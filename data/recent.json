@@ -1,6 +1,6 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-11-28T21:09+00:00",
+ "enimerosi": "2026-11-29T21:25+00:00",
  "proti_ektelesi": false,
  "listings": [
   {
@@ -100,64 +100,6 @@
    "first_seen": "2026-11-28",
    "detail_file": "data/details/jobfind/80ec9b9e-a83c-4d8c-86fa-a5e694ed213f.md",
    "text_chars": 1434
-  },
-  {
-   "source": "workable",
-   "id": "d0b88b38-2d09-40a8-aa54-b5c62eca7e52",
-   "title": "Project Manager/ Release Manager",
-   "company": "Qualco Group",
-   "location": "Athens, Attica",
-   "posted": "2026-11-26",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/rLSSBW2kAM9qkPdkt5TiQW/hybrid-project-manager%2F-release-manager-in-athens-at-qualco-group",
-   "apply": [
-    "https://jobs.workable.com/view/rLSSBW2kAM9qkPdkt5TiQW/hybrid-project-manager%2F-release-manager-in-athens-at-qualco-group/apply"
-   ],
-   "first_seen": "2026-11-27",
-   "detail_file": "data/details/workable/d0b88b38-2d09-40a8-aa54-b5c62eca7e52.md",
-   "text_chars": 4611
-  },
-  {
-   "source": "workable",
-   "id": "c763d7d6-093a-42b9-8b9d-f57090e7ca9c",
-   "title": "PPC Marketing Specialist (Remote)",
-   "company": "Sweat Pants Agency",
-   "location": "Athens, Attica",
-   "posted": "2026-11-26",
-   "workplace": "remote",
-   "url": "https://jobs.workable.com/view/qC3PHypK8G3rkff1yWksTf/ppc-marketing-specialist-(remote)-in-athens-at-sweat-pants-agency",
-   "apply": [
-    "https://jobs.workable.com/view/qC3PHypK8G3rkff1yWksTf/ppc-marketing-specialist-(remote)-in-athens-at-sweat-pants-agency/apply"
-   ],
-   "first_seen": "2026-11-27",
-   "detail_file": "data/details/workable/c763d7d6-093a-42b9-8b9d-f57090e7ca9c.md",
-   "text_chars": 6913
-  },
-  {
-   "source": "jobfind",
-   "id": "bb516fb9-45aa-4540-9852-5013c30f07f2",
-   "title": "Στέλεχος Marketing & Branding",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΣΥΝΤΑΓΜΑ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/bb516fb9-45aa-4540-9852-5013c30f07f2/",
-   "apply": [
-    "https://apply.workable.com/icapes/j/2E98052E9C"
-   ],
-   "first_seen": "2026-11-27",
-   "detail_file": "data/details/jobfind/bb516fb9-45aa-4540-9852-5013c30f07f2.md",
-   "text_chars": 4222
-  },
-  {
-   "source": "jobfind",
-   "id": "62a1326d-5793-4e4f-955e-a41d3da3a80d",
-   "title": "Στέλεχος Marketing",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΣΥΝΤΑΓΜΑ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/62a1326d-5793-4e4f-955e-a41d3da3a80d/",
-   "apply": [
-    "https://apply.workable.com/icapes/j/53B72621C0"
-   ],
-   "first_seen": "2026-11-27",
-   "detail_file": "data/details/jobfind/62a1326d-5793-4e4f-955e-a41d3da3a80d.md",
-   "text_chars": 4095
   }
  ]
 }

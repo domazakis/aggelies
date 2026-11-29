@@ -1,46 +1,28 @@
 {
- "imerominia": "2026-11-29",
+ "imerominia": "2026-11-30",
  "excluded": [
   {
-   "source": "jobfind",
-   "title": "Στελέχη Πωλήσεων | Πλήρης Εκπαίδευση",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/aba25abd-f116-4ed3-9dd6-b0cec26431aa/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
    "source": "alfavita",
-   "title": "28.11.2026 - 11:40 Δημόσιοι υπάλληλοι: Οι έξι οδηγοί του ΥΠΕΣ για την ενσωμάτωση σε νέα θέση Σημαντικές αλλαγές στον τρόπο με τον οποίο εντάσσονται οι εργαζόμενοι στις δημόσιες υπηρεσίες...",
-   "url": "https://www.alfavita.gr/ergasia/569670_dimosioi-ypalliloi-oi-exi-odigoi-toy-ypes-gia-tin-ensomatosi-se-nea-thesi",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "28.11.2026 - 02:45 Δημόσιο: Μπόνους έως 900 ευρώ για υπαλλήλους – Ποιοι το δικαιούνται (ΦΕΚ) Αυξημένα χρηματικά βραβεία, νέα κριτήρια αξιολόγησης και υψηλότερη κατώτατη επιβράβευση",
-   "url": "https://www.alfavita.gr/ergasia/569551_dimosio-mponoys-eos-900-eyro-gia-ypalliloys-poioi-dikaioyntai-fek",
+   "title": "29.11.2026 - 14:44 ΔΥΠΑ: Έρχονται οι «Ατομικοί Λογαριασμοί Δεξιοτήτων» και νέα προγράμματα κατάρτισης με δέσμευση πρόσληψης Έως τις 15 Ιανουαρίου 2027 η υποβολή προτάσεων στην πλατφόρμα της ΔΥΠΑ — Όσα παρουσιάστηκαν στο.",
+   "url": "https://www.alfavita.gr/ergasia/569760_dypa-erhontai-oi-atomikoi-logariasmoi-dexiotiton-kai-nea-programmata-katartisis-me",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "28 Νοε 2026 17:57 Προσλήψεις αποφοίτων γυμνασίου στον Δήμο Ξάνθης: Μέχρι πότε οι αιτήσεις Πώς θα κάνετε αίτηση για τις προσλήψεις στον Δήμο Ξάνθης",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/95855_proslipseis-apofoiton-gymnasioy-ston-dimo-xanthis-mehri-pote-oi-aitiseis",
+   "title": "29 Νοε 2026 17:54 Λιβαδειά: «Τρέχουν» οι αιτήσεις για 22 προσλήψεις αποφοίτων γυμνασίου και λυκείου Ποιες είναι οι ειδικότητες για τις 22 προσλήψεις αποφοίτων γυμνασίου και λυκείου στον Δήμο Λεβαδέων",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/95879_libadeia-trehoyn-oi-aitiseis-gia-22-proslipseis-apofoiton-gymnasioy-kai",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "28 Νοε 2026 17:16 Προσλήψεις και με απολυτήριο λυκείου στην Εφορεία Αρχαιοτήτων Φωκίδος Ποιες είναι οι ειδικότητες για τις προσλήψεις στην Εφορεία Αρχαιοτήτων Φωκίδος",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/95853_proslipseis-kai-me-apolytirio-lykeioy-stin-eforeia-arhaiotiton-fokidos",
+   "title": "29 Νοε 2026 14:52 Εφορεία Αρχαιοτήτων Φθιώτιδας και Ευρυτανίας: Προσλήψεις πτυχιούχων Ποιες είναι οι ειδικότητες για τις προσλήψεις στην Εφορεία Αρχαιοτήτων Φθιώτιδας και Ευρυτανίας",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/95871_eforeia-arhaiotiton-fthiotidas-kai-eyrytanias-proslipseis-ptyhioyhon",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "28 Νοε 2026 13:37 Δήμος Πειραιά: 60 εποχικές προσλήψεις αποφοίτων γυμνασίου και λυκείου Ποιες ειδικότητες περιλαμβάνονται στην προκήρυξη",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/95840_dimos-peiraia-60-epohikes-proslipseis-apofoiton-gymnasioy-kai-lykeioy",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "28 Νοε 2026 04:30 Θέση με αμοιβή έως 82.500 ευρώ στο Περιφερειακό Ταμείο Ανάπτυξης Ανατολικής Μακεδονίας και Θράκης Ποια είναι η ειδικότητα για τη θέση εργασίας στο Περιφερειακό Ταμείο Ανάπτυξης Ανατολικής...",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/95713_thesi-me-amoibi-eos-82500-eyro-sto-perifereiako-tameio-anaptyxis",
+   "title": "29 Νοε 2026 05:30 Υπουργείο Υγείας: Τέλος χρόνου για 155 προσλήψεις γιατρών Οι θέσεις κατανέμονται σε και στις επτά Υγειονομικές Περιφέρειες (Υ.ΠΕ.)",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/95792_ypoyrgeio-ygeias-telos-hronoy-gia-155-proslipseis-giatron",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]
