@@ -1,8 +1,136 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-11-29T21:25+00:00",
+ "enimerosi": "2026-12-01T04:02+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "99dec5a3-e08b-4682-97fe-d7a99899057b",
+   "title": "Communications & Branding Specialist",
+   "company": "Navarino",
+   "location": "Piraeus, Attica",
+   "posted": "2026-11-30",
+   "employment": "Full-time",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/k12R49yu9Qp7XkRj1n4ZTz/hybrid-communications-%26-branding-specialist-in-piraeus-at-navarino",
+   "apply": [
+    "https://jobs.workable.com/view/k12R49yu9Qp7XkRj1n4ZTz/hybrid-communications-%26-branding-specialist-in-piraeus-at-navarino/apply"
+   ],
+   "first_seen": "2026-12-01",
+   "detail_file": "data/details/workable/99dec5a3-e08b-4682-97fe-d7a99899057b.md",
+   "text_chars": 4926
+  },
+  {
+   "source": "workable",
+   "id": "bf4e1209-6618-46f1-aaa9-c54744aefbab",
+   "title": "Marketing & Communications Manager",
+   "company": "TOPOSOPHY",
+   "location": "Athens, Attica",
+   "posted": "2026-11-30",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/pC9hvkHpGAsMGrd1aDsdnZ/marketing-%26-communications-manager-in-athens-at-toposophy",
+   "apply": [
+    "https://jobs.workable.com/view/pC9hvkHpGAsMGrd1aDsdnZ/marketing-%26-communications-manager-in-athens-at-toposophy/apply"
+   ],
+   "first_seen": "2026-12-01",
+   "detail_file": "data/details/workable/bf4e1209-6618-46f1-aaa9-c54744aefbab.md",
+   "text_chars": 5768
+  },
+  {
+   "source": "workable",
+   "id": "1c1d26c3-610c-4d96-8829-4488c111dbd7",
+   "title": "Development Manager",
+   "company": "ActionAid Hellas",
+   "location": "Athens, Attica",
+   "posted": "2026-11-30",
+   "employment": "Full-time",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/4tmwTzJ6pt8ssFjxhiWdAT/hybrid-development-manager-in-athens-at-actionaid-hellas",
+   "apply": [
+    "https://jobs.workable.com/view/4tmwTzJ6pt8ssFjxhiWdAT/hybrid-development-manager-in-athens-at-actionaid-hellas/apply"
+   ],
+   "first_seen": "2026-12-01",
+   "detail_file": "data/details/workable/1c1d26c3-610c-4d96-8829-4488c111dbd7.md",
+   "text_chars": 4281
+  },
+  {
+   "source": "workable",
+   "id": "d731266c-6133-4387-8228-948c153da9ad",
+   "title": "Senior Project Manager (French Speaker)",
+   "company": "Qualco Group",
+   "location": "Athens, Attica",
+   "posted": "2026-11-17",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/szdYXTeQXgy1XZG9s43bgx/hybrid-senior-project-manager-(french-speaker)-in-athens-at-qualco-group",
+   "apply": [
+    "https://jobs.workable.com/view/szdYXTeQXgy1XZG9s43bgx/hybrid-senior-project-manager-(french-speaker)-in-athens-at-qualco-group/apply"
+   ],
+   "first_seen": "2026-12-01",
+   "detail_file": "data/details/workable/d731266c-6133-4387-8228-948c153da9ad.md",
+   "text_chars": 5007
+  },
+  {
+   "source": "workable",
+   "id": "872bbabe-62cb-4611-a031-f442e2cbcefe",
+   "title": "Hearing Manager - Employee Relations Project",
+   "company": "PEOPLECERT",
+   "location": "Athens, Attica",
+   "posted": "2026-11-30",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/hG76T33KPXyMWcpRBzjisW/hearing-manager---employee-relations-project-in-athens-at-peoplecert",
+   "apply": [
+    "https://jobs.workable.com/view/hG76T33KPXyMWcpRBzjisW/hearing-manager---employee-relations-project-in-athens-at-peoplecert/apply"
+   ],
+   "first_seen": "2026-12-01",
+   "detail_file": "data/details/workable/872bbabe-62cb-4611-a031-f442e2cbcefe.md",
+   "text_chars": 4455
+  },
+  {
+   "source": "workable",
+   "id": "9f65bff7-0ce7-4531-b248-9f5ae9661cd9",
+   "title": "Infrastructure and Capital Projects Manager",
+   "company": "Accenture Greece",
+   "location": "Athens, Central Athens",
+   "posted": "2026-11-30",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/kFBSGZapKHkJXLGsscwDSR/infrastructure-and-capital-projects-manager-in-athens-at-accenture-greece",
+   "apply": [
+    "https://jobs.workable.com/view/kFBSGZapKHkJXLGsscwDSR/infrastructure-and-capital-projects-manager-in-athens-at-accenture-greece/apply"
+   ],
+   "first_seen": "2026-12-01",
+   "detail_file": "data/details/workable/9f65bff7-0ce7-4531-b248-9f5ae9661cd9.md",
+   "text_chars": 6224
+  },
+  {
+   "source": "workable",
+   "id": "47706d5c-2ac9-4f90-9f53-3fe3b8fb7064",
+   "title": "Digital Media Specialist (Performance)",
+   "company": "Sleed",
+   "location": "Athens, Attica",
+   "posted": "2026-11-30",
+   "employment": "Full-time",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/9PDUzvgdzEh3iZWPUPfi3L/hybrid-digital-media-specialist-(performance)-in-athens-at-sleed",
+   "apply": [
+    "https://jobs.workable.com/view/9PDUzvgdzEh3iZWPUPfi3L/hybrid-digital-media-specialist-(performance)-in-athens-at-sleed/apply"
+   ],
+   "first_seen": "2026-12-01",
+   "detail_file": "data/details/workable/47706d5c-2ac9-4f90-9f53-3fe3b8fb7064.md",
+   "text_chars": 4419
+  },
+  {
+   "source": "jobfind",
+   "id": "15f66086-5e3d-4d88-9824-f30c21b3cb43",
+   "title": "Βοηθός Εμπορικής Διεύθυνσης",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΓΚΥΖΗ (ΠΛΗΣΙΟΝ ΑΡΕΙΟΥ ΠΑΓΟΥ)",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/15f66086-5e3d-4d88-9824-f30c21b3cb43/",
+   "first_seen": "2026-12-01",
+   "detail_file": "data/details/jobfind/15f66086-5e3d-4d88-9824-f30c21b3cb43.md",
+   "text_chars": 1872
+  },
   {
    "source": "workable",
    "id": "ad7e0062-7c80-46e2-a6f1-86d3156f2f8b",
@@ -29,77 +157,6 @@
    "first_seen": "2026-11-29",
    "detail_file": "data/details/jobfind/68acdd27-48ff-4415-9a71-adbebc2f8e89.md",
    "text_chars": 1487
-  },
-  {
-   "source": "workable",
-   "id": "beddeda1-cf8b-4a16-90cb-90ab79735bd3",
-   "title": "Performance Marketing Specialist, Ogilvy One (Ref. 0102611)",
-   "company": "Ogilvy Greece",
-   "location": "Gerakas, Attica",
-   "posted": "2026-11-27",
-   "employment": "Full-time",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/pz1jjzCnUnq4rDFCn2GDvv/hybrid-performance-marketing-specialist%2C-ogilvy-one-(ref.-0102611)-in-gerakas-at-ogilvy-greece",
-   "apply": [
-    "https://jobs.workable.com/view/pz1jjzCnUnq4rDFCn2GDvv/hybrid-performance-marketing-specialist%2C-ogilvy-one-(ref.-0102611)-in-gerakas-at-ogilvy-greece/apply"
-   ],
-   "first_seen": "2026-11-28",
-   "detail_file": "data/details/workable/beddeda1-cf8b-4a16-90cb-90ab79735bd3.md",
-   "text_chars": 2320
-  },
-  {
-   "source": "workable",
-   "id": "d4310b43-78ad-4c8c-a7a4-2d7476c339cc",
-   "title": "Marketing Specialist",
-   "company": "Papoutsanis SA",
-   "location": "Kifisia, Attica",
-   "posted": "2026-11-27",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/scJBcfqcTapdbjeBvUafPE/marketing-specialist-in-kifisia-at-papoutsanis-sa",
-   "apply": [
-    "https://jobs.workable.com/view/scJBcfqcTapdbjeBvUafPE/marketing-specialist-in-kifisia-at-papoutsanis-sa/apply"
-   ],
-   "first_seen": "2026-11-28",
-   "detail_file": "data/details/workable/d4310b43-78ad-4c8c-a7a4-2d7476c339cc.md",
-   "text_chars": 2967
-  },
-  {
-   "source": "workable",
-   "id": "a87122b4-e014-4d27-9ea8-a994b71255a4",
-   "title": "Digital Media Specialist (Performance)",
-   "company": "Sleed",
-   "location": "Athens, Attica",
-   "posted": "2026-11-27",
-   "employment": "Full-time",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/mNoXBTGNUmtyFaDHkBv8fC/hybrid-digital-media-specialist-(performance)-in-athens-at-sleed",
-   "apply": [
-    "https://jobs.workable.com/view/mNoXBTGNUmtyFaDHkBv8fC/hybrid-digital-media-specialist-(performance)-in-athens-at-sleed/apply"
-   ],
-   "first_seen": "2026-11-28",
-   "detail_file": "data/details/workable/a87122b4-e014-4d27-9ea8-a994b71255a4.md",
-   "text_chars": 4419
-  },
-  {
-   "source": "jobfind",
-   "id": "a784f379-43fd-4f9f-be98-a4143d453f32",
-   "title": "Συντονιστής / Συντονίστρια Προωθητικών Ενεργειών (Field & Office), Εταιρικό Αυτοκίνητο, Πλήρης Απασχόληση",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΑΜΠΕΛΟΚΗΠΟΙ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a784f379-43fd-4f9f-be98-a4143d453f32/",
-   "first_seen": "2026-11-28",
-   "detail_file": "data/details/jobfind/a784f379-43fd-4f9f-be98-a4143d453f32.md",
-   "text_chars": 2131
-  },
-  {
-   "source": "jobfind",
-   "id": "80ec9b9e-a83c-4d8c-86fa-a5e694ed213f",
-   "title": "Υπεύθυνος Μάρκετινγκ",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΙΛΙΟΝ - ΑΞΙΟΥ 1",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/80ec9b9e-a83c-4d8c-86fa-a5e694ed213f/",
-   "first_seen": "2026-11-28",
-   "detail_file": "data/details/jobfind/80ec9b9e-a83c-4d8c-86fa-a5e694ed213f.md",
-   "text_chars": 1434
   }
  ]
 }
