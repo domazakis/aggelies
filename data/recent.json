@@ -1,8 +1,79 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-01T04:02+00:00",
+ "enimerosi": "2026-12-02T11:56+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "f96ec640-0db1-40b8-8fc0-dcbab19c430d",
+   "title": "EMEA Events Excellence Associate",
+   "company": "Forvis Mazars Greece",
+   "location": "Athens, Attica",
+   "posted": "2026-12-01",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/wNsBA3RzW8kCPbkGFPiP9H/hybrid-emea-events-excellence-associate-in-athens-at-forvis-mazars-greece",
+   "apply": [
+    "https://jobs.workable.com/view/wNsBA3RzW8kCPbkGFPiP9H/hybrid-emea-events-excellence-associate-in-athens-at-forvis-mazars-greece/apply"
+   ],
+   "first_seen": "2026-12-02",
+   "detail_file": "data/details/workable/f96ec640-0db1-40b8-8fc0-dcbab19c430d.md",
+   "text_chars": 2770
+  },
+  {
+   "source": "workable",
+   "id": "a49abeda-8957-48ee-850b-691a8f817846",
+   "title": "Experiences, Programming & Partnerships Manager",
+   "company": "TOPOSOPHY",
+   "location": "Athens, Attica",
+   "posted": "2026-12-01",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/mjUSEvyxgrbJdgyNM5816L/experiences%2C-programming-%26-partnerships-manager-in-athens-at-toposophy",
+   "apply": [
+    "https://jobs.workable.com/view/mjUSEvyxgrbJdgyNM5816L/experiences%2C-programming-%26-partnerships-manager-in-athens-at-toposophy/apply"
+   ],
+   "first_seen": "2026-12-02",
+   "detail_file": "data/details/workable/a49abeda-8957-48ee-850b-691a8f817846.md",
+   "text_chars": 3733
+  },
+  {
+   "source": "jobfind",
+   "id": "dc73e0be-1218-4120-9ac1-0d2f47b7ad88",
+   "title": "Marketing Trainee",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΑΛΙΜΟΣ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/dc73e0be-1218-4120-9ac1-0d2f47b7ad88/",
+   "first_seen": "2026-12-02",
+   "detail_file": "data/details/jobfind/dc73e0be-1218-4120-9ac1-0d2f47b7ad88.md",
+   "text_chars": 2480
+  },
+  {
+   "source": "alfavita",
+   "id": "570240",
+   "title": "02.12.2026 - 11:44 Δημόσιο: Πρόσκληση απόσπασης στη Γενική Γραμματεία Επικοινωνίας και Ενημέρωσης Η διάρκεια της απόσπασης ορίζεται σε δύο έτη με δυνατότητα ισόχρονης παράτασης έως δύο φορές",
+   "url": "https://www.alfavita.gr/ergasia/570240_dimosio-prosklisi-apospasis-sti-geniki-grammateia-epikoinonias-kai-enimerosis",
+   "apply": [
+    "mailto:"
+   ],
+   "emails": [
+    "protokollo@government.gr",
+    "apospaseis@media.gov.gr"
+   ],
+   "first_seen": "2026-12-02",
+   "detail_file": "data/details/alfavita/570240.md",
+   "text_chars": 5684
+  },
+  {
+   "source": "alfavita",
+   "id": "570017",
+   "title": "01.12.2026 - 09:48 Δημόσιο: Προσλήψεις σε μουσεία και αρχαιολογικούς χώρους με 11 προκηρύξεις Θέσεις εργασίας στο υπουργείο Πολιτισμού για απόφοιτους ΑΕΙ, ΤΕΙ, λυκείου και γυμνασίου",
+   "url": "https://www.alfavita.gr/ergasia/570017_dimosio-proslipseis-se-moyseia-kai-arhaiologikoys-horoys-me-11-prokiryxeis",
+   "apply": [
+    "mailto:"
+   ],
+   "first_seen": "2026-12-02",
+   "detail_file": "data/details/alfavita/570017.md",
+   "text_chars": 5271
+  },
   {
    "source": "workable",
    "id": "99dec5a3-e08b-4682-97fe-d7a99899057b",
@@ -130,33 +201,6 @@
    "first_seen": "2026-12-01",
    "detail_file": "data/details/jobfind/15f66086-5e3d-4d88-9824-f30c21b3cb43.md",
    "text_chars": 1872
-  },
-  {
-   "source": "workable",
-   "id": "ad7e0062-7c80-46e2-a6f1-86d3156f2f8b",
-   "title": "Digital Marketing Specialist (LIUBA)",
-   "company": "Seaborne Shipbrokers S.A.",
-   "location": "Glyfada, Attica",
-   "posted": "2026-11-28",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/nqyQN6rs4W9NN3nZSmfXHn/digital-marketing-specialist-(liuba)-in-glyfada-at-seaborne-shipbrokers-s.a.",
-   "apply": [
-    "https://jobs.workable.com/view/nqyQN6rs4W9NN3nZSmfXHn/digital-marketing-specialist-(liuba)-in-glyfada-at-seaborne-shipbrokers-s.a./apply"
-   ],
-   "first_seen": "2026-11-29",
-   "detail_file": "data/details/workable/ad7e0062-7c80-46e2-a6f1-86d3156f2f8b.md",
-   "text_chars": 2434
-  },
-  {
-   "source": "jobfind",
-   "id": "68acdd27-48ff-4415-9a71-adbebc2f8e89",
-   "title": "Promotion & Events",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΑΘΗΝΑ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/68acdd27-48ff-4415-9a71-adbebc2f8e89/",
-   "first_seen": "2026-11-29",
-   "detail_file": "data/details/jobfind/68acdd27-48ff-4415-9a71-adbebc2f8e89.md",
-   "text_chars": 1487
   }
  ]
 }
