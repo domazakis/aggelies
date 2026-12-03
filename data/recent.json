@@ -1,8 +1,93 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-02T11:56+00:00",
+ "enimerosi": "2026-12-03T15:59+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "ab00ab93-4391-4920-8158-c0a16b3abea6",
+   "title": "Marketing Specialist",
+   "company": "Intale",
+   "location": "Athens, Attica",
+   "posted": "2026-12-03",
+   "employment": "Full-time",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/n7JENFzLfQ7fdua1CBR4yA/hybrid-marketing-specialist-in-athens-at-intale",
+   "apply": [
+    "https://jobs.workable.com/view/n7JENFzLfQ7fdua1CBR4yA/hybrid-marketing-specialist-in-athens-at-intale/apply"
+   ],
+   "first_seen": "2026-12-03",
+   "detail_file": "data/details/workable/ab00ab93-4391-4920-8158-c0a16b3abea6.md",
+   "text_chars": 2839
+  },
+  {
+   "source": "workable",
+   "id": "3944ba1d-9d2a-4d72-a9ca-607c3ee481c2",
+   "title": "Digital Marketing Specialist",
+   "company": "Volton",
+   "location": "Athens, Attica",
+   "posted": "2026-12-03",
+   "employment": "Full-time",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/85ao748K9sf94VgGoEUuQS/hybrid-digital-marketing-specialist-in-athens-at-volton",
+   "apply": [
+    "https://jobs.workable.com/view/85ao748K9sf94VgGoEUuQS/hybrid-digital-marketing-specialist-in-athens-at-volton/apply"
+   ],
+   "first_seen": "2026-12-03",
+   "detail_file": "data/details/workable/3944ba1d-9d2a-4d72-a9ca-607c3ee481c2.md",
+   "text_chars": 4030
+  },
+  {
+   "source": "workable",
+   "id": "2357803d-df19-453e-b940-76544fbc1a65",
+   "title": "Senior Content Associate / Senior Editorial Associate - Athens-based (on-site)",
+   "company": "PEOPLECERT",
+   "location": "Athens, Attica",
+   "posted": "2026-12-02",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/5n82fdTWxZvW26n1dMPwBp/senior-content-associate-%2F-senior-editorial-associate---athens-based-(on-site)-in-athens-at-peoplecert",
+   "apply": [
+    "https://jobs.workable.com/view/5n82fdTWxZvW26n1dMPwBp/senior-content-associate-%2F-senior-editorial-associate---athens-based-(on-site)-in-athens-at-peoplecert/apply"
+   ],
+   "first_seen": "2026-12-03",
+   "detail_file": "data/details/workable/2357803d-df19-453e-b940-76544fbc1a65.md",
+   "text_chars": 5184
+  },
+  {
+   "source": "workable",
+   "id": "a4e0d362-a75b-4df2-a4f0-d17fa68f0dfc",
+   "title": "French Content & Ad Moderator - Relocation to Sofia (€1,500 Bonus)",
+   "company": "Next Job Abroad",
+   "location": "Athens, Attica",
+   "posted": "2026-12-02",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/mmSAdnBYqku5xWwUXyxvcS/french-content-%26-ad-moderator---relocation-to-sofia-(%E2%82%AC1%2C500-bonus)-in-athens-at-next-job-abroad",
+   "apply": [
+    "https://jobs.workable.com/view/mmSAdnBYqku5xWwUXyxvcS/french-content-%26-ad-moderator---relocation-to-sofia-(%E2%82%AC1%2C500-bonus)-in-athens-at-next-job-abroad/apply"
+   ],
+   "first_seen": "2026-12-03",
+   "detail_file": "data/details/workable/a4e0d362-a75b-4df2-a4f0-d17fa68f0dfc.md",
+   "text_chars": 6232
+  },
+  {
+   "source": "workable",
+   "id": "84dc2cac-01d2-4bd0-a36a-ac34efabd47a",
+   "title": "Digital Content Creator | Full-time | Destsetters",
+   "company": "Destsetters",
+   "location": "Athens, Attica",
+   "posted": "2026-12-03",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/hpyd6Ao8XNanihLyjWcUw7/digital-content-creator-%7C-full-time-%7C-destsetters-in-athens-at-destsetters",
+   "apply": [
+    "https://jobs.workable.com/view/hpyd6Ao8XNanihLyjWcUw7/digital-content-creator-%7C-full-time-%7C-destsetters-in-athens-at-destsetters/apply"
+   ],
+   "first_seen": "2026-12-03",
+   "detail_file": "data/details/workable/84dc2cac-01d2-4bd0-a36a-ac34efabd47a.md",
+   "text_chars": 2911
+  },
   {
    "source": "workable",
    "id": "f96ec640-0db1-40b8-8fc0-dcbab19c430d",
