@@ -1,17 +1,17 @@
-# Συλλογή 2026-12-03 (15:59 UTC)
+# Συλλογή 2026-12-05 (21:34 UTC)
 
 | Πηγή | Αιτήματα OK | Βρέθηκαν | Νέες | Κόπηκαν από τίτλο | Σφάλματα |
 |---|---|---|---|---|---|
 | kariera | 0/30 | 0 | 0 | 0 | 30 |
-| workable | 23/23 | 104 | 5 | 3 | 0 |
-| jobfind | 18/18 | 155 | 0 | 10 | 0 |
+| workable | 23/23 | 100 | 1 | 0 | 0 |
+| jobfind | 18/18 | 154 | 1 | 6 | 0 |
 | onassis | 1/1 | 1 | 0 | 0 | 0 |
-| alfavita | 1/1 | 30 | 0 | 10 | 0 |
-| proson | 1/1 | 22 | 0 | 10 | 0 |
+| alfavita | 1/1 | 30 | 0 | 12 | 0 |
+| proson | 1/1 | 22 | 0 | 4 | 0 |
 
-Στο recent.json: 18 αγγελίες (από τις οποίες 5 νέες σήμερα).
+Στο recent.json: 7 αγγελίες (από τις οποίες 2 νέες σήμερα).
 
-jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing, Stelexi_Epixeiriseon, Account_Manager_Project_Manager, Dieuthintes_Dioikitika_Stelexi, Symvouloi_Epixeiriseon, Symvouloi_Espa_Anaptyxiakon_Programmaton, Tourismos, Animateur_Personal_Trainer, Guest_Relations, Maitre, Loipes_Eidikotites_Tourismou, Polites_Touristikon_Katastimaton, Stelexi_Xenodoxeion
+jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing, Stelexi_Epixeiriseon, Account_Manager_Project_Manager, Dieuthintes_Dioikitika_Stelexi, Symvouloi_Epixeiriseon, Symvouloi_Espa_Anaptyxiakon_Programmaton, Tourismos, Animateur_Personal_Trainer, Guest_Relations, Loipes_Eidikotites_Tourismou, Polites_Touristikon_Katastimaton, Stelexi_Xenodoxeion
 
 ## Σφάλματα kariera
 - HTTP 403: https://www.kariera.gr/jobs?title=%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B1&location=Athens

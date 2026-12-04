@@ -1,8 +1,35 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-03T15:59+00:00",
+ "enimerosi": "2026-12-04T21:34+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "57335c82-953c-4bbf-8592-9ca80a84cb37",
+   "title": "Senior CRM & Marketing Automation Specialist",
+   "company": "INTERAMERICAN HELLENIC LIFE INSURANCE COMPANY S.A.",
+   "location": "Athens, Central Athens",
+   "posted": "2026-12-03",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/bLxeAxKu8nP31uUQdFekcn/senior-crm-%26-marketing-automation-specialist-in-athens-at-interamerican-hellenic-life-insurance-company-s.a.",
+   "apply": [
+    "https://jobs.workable.com/view/bLxeAxKu8nP31uUQdFekcn/senior-crm-%26-marketing-automation-specialist-in-athens-at-interamerican-hellenic-life-insurance-company-s.a./apply"
+   ],
+   "first_seen": "2026-12-05",
+   "detail_file": "data/details/workable/57335c82-953c-4bbf-8592-9ca80a84cb37.md",
+   "text_chars": 3618
+  },
+  {
+   "source": "jobfind",
+   "id": "71491afb-306e-4c7d-9822-eff20486fa00",
+   "title": "ΥΠΑΛΛΗΛΟΣ ΔΙΑΧΕΙΡΙΣΗΣ SOCIAL MEDIA & ΨΗΦΙΑΚΗΣ ΕΠΙΚΟΙΝΩΝΙΑΣ",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΣΥΝΤΑΓΜΑ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/71491afb-306e-4c7d-9822-eff20486fa00/",
+   "first_seen": "2026-12-05",
+   "detail_file": "data/details/jobfind/71491afb-306e-4c7d-9822-eff20486fa00.md",
+   "text_chars": 2878
+  },
   {
    "source": "workable",
    "id": "ab00ab93-4391-4920-8158-c0a16b3abea6",
@@ -87,205 +114,6 @@
    "first_seen": "2026-12-03",
    "detail_file": "data/details/workable/84dc2cac-01d2-4bd0-a36a-ac34efabd47a.md",
    "text_chars": 2911
-  },
-  {
-   "source": "workable",
-   "id": "f96ec640-0db1-40b8-8fc0-dcbab19c430d",
-   "title": "EMEA Events Excellence Associate",
-   "company": "Forvis Mazars Greece",
-   "location": "Athens, Attica",
-   "posted": "2026-12-01",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/wNsBA3RzW8kCPbkGFPiP9H/hybrid-emea-events-excellence-associate-in-athens-at-forvis-mazars-greece",
-   "apply": [
-    "https://jobs.workable.com/view/wNsBA3RzW8kCPbkGFPiP9H/hybrid-emea-events-excellence-associate-in-athens-at-forvis-mazars-greece/apply"
-   ],
-   "first_seen": "2026-12-02",
-   "detail_file": "data/details/workable/f96ec640-0db1-40b8-8fc0-dcbab19c430d.md",
-   "text_chars": 2770
-  },
-  {
-   "source": "workable",
-   "id": "a49abeda-8957-48ee-850b-691a8f817846",
-   "title": "Experiences, Programming & Partnerships Manager",
-   "company": "TOPOSOPHY",
-   "location": "Athens, Attica",
-   "posted": "2026-12-01",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/mjUSEvyxgrbJdgyNM5816L/experiences%2C-programming-%26-partnerships-manager-in-athens-at-toposophy",
-   "apply": [
-    "https://jobs.workable.com/view/mjUSEvyxgrbJdgyNM5816L/experiences%2C-programming-%26-partnerships-manager-in-athens-at-toposophy/apply"
-   ],
-   "first_seen": "2026-12-02",
-   "detail_file": "data/details/workable/a49abeda-8957-48ee-850b-691a8f817846.md",
-   "text_chars": 3733
-  },
-  {
-   "source": "jobfind",
-   "id": "dc73e0be-1218-4120-9ac1-0d2f47b7ad88",
-   "title": "Marketing Trainee",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΑΛΙΜΟΣ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/dc73e0be-1218-4120-9ac1-0d2f47b7ad88/",
-   "first_seen": "2026-12-02",
-   "detail_file": "data/details/jobfind/dc73e0be-1218-4120-9ac1-0d2f47b7ad88.md",
-   "text_chars": 2480
-  },
-  {
-   "source": "alfavita",
-   "id": "570240",
-   "title": "02.12.2026 - 11:44 Δημόσιο: Πρόσκληση απόσπασης στη Γενική Γραμματεία Επικοινωνίας και Ενημέρωσης Η διάρκεια της απόσπασης ορίζεται σε δύο έτη με δυνατότητα ισόχρονης παράτασης έως δύο φορές",
-   "url": "https://www.alfavita.gr/ergasia/570240_dimosio-prosklisi-apospasis-sti-geniki-grammateia-epikoinonias-kai-enimerosis",
-   "apply": [
-    "mailto:"
-   ],
-   "emails": [
-    "protokollo@government.gr",
-    "apospaseis@media.gov.gr"
-   ],
-   "first_seen": "2026-12-02",
-   "detail_file": "data/details/alfavita/570240.md",
-   "text_chars": 5684
-  },
-  {
-   "source": "alfavita",
-   "id": "570017",
-   "title": "01.12.2026 - 09:48 Δημόσιο: Προσλήψεις σε μουσεία και αρχαιολογικούς χώρους με 11 προκηρύξεις Θέσεις εργασίας στο υπουργείο Πολιτισμού για απόφοιτους ΑΕΙ, ΤΕΙ, λυκείου και γυμνασίου",
-   "url": "https://www.alfavita.gr/ergasia/570017_dimosio-proslipseis-se-moyseia-kai-arhaiologikoys-horoys-me-11-prokiryxeis",
-   "apply": [
-    "mailto:"
-   ],
-   "first_seen": "2026-12-02",
-   "detail_file": "data/details/alfavita/570017.md",
-   "text_chars": 5271
-  },
-  {
-   "source": "workable",
-   "id": "99dec5a3-e08b-4682-97fe-d7a99899057b",
-   "title": "Communications & Branding Specialist",
-   "company": "Navarino",
-   "location": "Piraeus, Attica",
-   "posted": "2026-11-30",
-   "employment": "Full-time",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/k12R49yu9Qp7XkRj1n4ZTz/hybrid-communications-%26-branding-specialist-in-piraeus-at-navarino",
-   "apply": [
-    "https://jobs.workable.com/view/k12R49yu9Qp7XkRj1n4ZTz/hybrid-communications-%26-branding-specialist-in-piraeus-at-navarino/apply"
-   ],
-   "first_seen": "2026-12-01",
-   "detail_file": "data/details/workable/99dec5a3-e08b-4682-97fe-d7a99899057b.md",
-   "text_chars": 4926
-  },
-  {
-   "source": "workable",
-   "id": "bf4e1209-6618-46f1-aaa9-c54744aefbab",
-   "title": "Marketing & Communications Manager",
-   "company": "TOPOSOPHY",
-   "location": "Athens, Attica",
-   "posted": "2026-11-30",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/pC9hvkHpGAsMGrd1aDsdnZ/marketing-%26-communications-manager-in-athens-at-toposophy",
-   "apply": [
-    "https://jobs.workable.com/view/pC9hvkHpGAsMGrd1aDsdnZ/marketing-%26-communications-manager-in-athens-at-toposophy/apply"
-   ],
-   "first_seen": "2026-12-01",
-   "detail_file": "data/details/workable/bf4e1209-6618-46f1-aaa9-c54744aefbab.md",
-   "text_chars": 5768
-  },
-  {
-   "source": "workable",
-   "id": "1c1d26c3-610c-4d96-8829-4488c111dbd7",
-   "title": "Development Manager",
-   "company": "ActionAid Hellas",
-   "location": "Athens, Attica",
-   "posted": "2026-11-30",
-   "employment": "Full-time",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/4tmwTzJ6pt8ssFjxhiWdAT/hybrid-development-manager-in-athens-at-actionaid-hellas",
-   "apply": [
-    "https://jobs.workable.com/view/4tmwTzJ6pt8ssFjxhiWdAT/hybrid-development-manager-in-athens-at-actionaid-hellas/apply"
-   ],
-   "first_seen": "2026-12-01",
-   "detail_file": "data/details/workable/1c1d26c3-610c-4d96-8829-4488c111dbd7.md",
-   "text_chars": 4281
-  },
-  {
-   "source": "workable",
-   "id": "d731266c-6133-4387-8228-948c153da9ad",
-   "title": "Senior Project Manager (French Speaker)",
-   "company": "Qualco Group",
-   "location": "Athens, Attica",
-   "posted": "2026-11-17",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/szdYXTeQXgy1XZG9s43bgx/hybrid-senior-project-manager-(french-speaker)-in-athens-at-qualco-group",
-   "apply": [
-    "https://jobs.workable.com/view/szdYXTeQXgy1XZG9s43bgx/hybrid-senior-project-manager-(french-speaker)-in-athens-at-qualco-group/apply"
-   ],
-   "first_seen": "2026-12-01",
-   "detail_file": "data/details/workable/d731266c-6133-4387-8228-948c153da9ad.md",
-   "text_chars": 5007
-  },
-  {
-   "source": "workable",
-   "id": "872bbabe-62cb-4611-a031-f442e2cbcefe",
-   "title": "Hearing Manager - Employee Relations Project",
-   "company": "PEOPLECERT",
-   "location": "Athens, Attica",
-   "posted": "2026-11-30",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/hG76T33KPXyMWcpRBzjisW/hearing-manager---employee-relations-project-in-athens-at-peoplecert",
-   "apply": [
-    "https://jobs.workable.com/view/hG76T33KPXyMWcpRBzjisW/hearing-manager---employee-relations-project-in-athens-at-peoplecert/apply"
-   ],
-   "first_seen": "2026-12-01",
-   "detail_file": "data/details/workable/872bbabe-62cb-4611-a031-f442e2cbcefe.md",
-   "text_chars": 4455
-  },
-  {
-   "source": "workable",
-   "id": "9f65bff7-0ce7-4531-b248-9f5ae9661cd9",
-   "title": "Infrastructure and Capital Projects Manager",
-   "company": "Accenture Greece",
-   "location": "Athens, Central Athens",
-   "posted": "2026-11-30",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/kFBSGZapKHkJXLGsscwDSR/infrastructure-and-capital-projects-manager-in-athens-at-accenture-greece",
-   "apply": [
-    "https://jobs.workable.com/view/kFBSGZapKHkJXLGsscwDSR/infrastructure-and-capital-projects-manager-in-athens-at-accenture-greece/apply"
-   ],
-   "first_seen": "2026-12-01",
-   "detail_file": "data/details/workable/9f65bff7-0ce7-4531-b248-9f5ae9661cd9.md",
-   "text_chars": 6224
-  },
-  {
-   "source": "workable",
-   "id": "47706d5c-2ac9-4f90-9f53-3fe3b8fb7064",
-   "title": "Digital Media Specialist (Performance)",
-   "company": "Sleed",
-   "location": "Athens, Attica",
-   "posted": "2026-11-30",
-   "employment": "Full-time",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/9PDUzvgdzEh3iZWPUPfi3L/hybrid-digital-media-specialist-(performance)-in-athens-at-sleed",
-   "apply": [
-    "https://jobs.workable.com/view/9PDUzvgdzEh3iZWPUPfi3L/hybrid-digital-media-specialist-(performance)-in-athens-at-sleed/apply"
-   ],
-   "first_seen": "2026-12-01",
-   "detail_file": "data/details/workable/47706d5c-2ac9-4f90-9f53-3fe3b8fb7064.md",
-   "text_chars": 4419
-  },
-  {
-   "source": "jobfind",
-   "id": "15f66086-5e3d-4d88-9824-f30c21b3cb43",
-   "title": "Βοηθός Εμπορικής Διεύθυνσης",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΓΚΥΖΗ (ΠΛΗΣΙΟΝ ΑΡΕΙΟΥ ΠΑΓΟΥ)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/15f66086-5e3d-4d88-9824-f30c21b3cb43/",
-   "first_seen": "2026-12-01",
-   "detail_file": "data/details/jobfind/15f66086-5e3d-4d88-9824-f30c21b3cb43.md",
-   "text_chars": 1872
   }
  ]
 }
