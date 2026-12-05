@@ -1,15 +1,15 @@
-# Συλλογή 2026-12-05 (21:34 UTC)
+# Συλλογή 2026-12-06 (21:23 UTC)
 
 | Πηγή | Αιτήματα OK | Βρέθηκαν | Νέες | Κόπηκαν από τίτλο | Σφάλματα |
 |---|---|---|---|---|---|
 | kariera | 0/30 | 0 | 0 | 0 | 30 |
-| workable | 23/23 | 100 | 1 | 0 | 0 |
-| jobfind | 18/18 | 154 | 1 | 6 | 0 |
+| workable | 23/23 | 99 | 0 | 0 | 0 |
+| jobfind | 17/17 | 152 | 0 | 0 | 0 |
 | onassis | 1/1 | 1 | 0 | 0 | 0 |
-| alfavita | 1/1 | 30 | 0 | 12 | 0 |
-| proson | 1/1 | 22 | 0 | 4 | 0 |
+| alfavita | 1/1 | 30 | 0 | 1 | 0 |
+| proson | 1/1 | 22 | 0 | 3 | 0 |
 
-Στο recent.json: 7 αγγελίες (από τις οποίες 2 νέες σήμερα).
+Στο recent.json: 2 αγγελίες (από τις οποίες 0 νέες σήμερα).
 
 jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing, Stelexi_Epixeiriseon, Account_Manager_Project_Manager, Dieuthintes_Dioikitika_Stelexi, Symvouloi_Epixeiriseon, Symvouloi_Espa_Anaptyxiakon_Programmaton, Tourismos, Animateur_Personal_Trainer, Guest_Relations, Loipes_Eidikotites_Tourismou, Polites_Touristikon_Katastimaton, Stelexi_Xenodoxeion
 
