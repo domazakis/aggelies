@@ -1,28 +1,40 @@
 {
- "imerominia": "2026-12-06",
+ "imerominia": "2026-12-07",
  "excluded": [
   {
+   "source": "jobfind",
+   "title": "Β' Μάγειρας",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2e3dcf4b-599b-4ce6-ab76-ea451a46054d/",
+   "reason": "εστίαση"
+  },
+  {
    "source": "alfavita",
-   "title": "05.12.2026 - 13:09 ΔΕΗ: 23 ειδικότητες με προσλήψεις εκτός ΑΣΕΠ Πού υπάρχουν θέσεις και μέχρι πότε οι αιτήσεις",
-   "url": "https://www.alfavita.gr/ergasia/570729_dei-23-eidikotites-me-proslipseis-ektos-asep",
+   "title": "06.12.2026 - 22:40 Δύο δουλειές για έναν μισθό: Γιατί η δεύτερη εργασία γίνεται αναγκαιότητα για χιλιάδες εργαζομένους Τα στοιχεία από ΗΠΑ και Ευρώπη αποτυπώνουν μια νέα εργασιακή πραγματικότητα",
+   "url": "https://www.alfavita.gr/ergasia/570056_dyo-doyleies-gia-enan-mistho-giati-i-deyteri-ergasia-ginetai-anagkaiotita-gia",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "06.12.2026 - 22:00 Μαζική έξοδος από το Δημόσιο έως το 2027 – Ποιοι παράγοντες οδηγούν χιλιάδες υπαλλήλους στην αποχώρηση Συνταξιοδοτήσεις, επαγγελματική εξουθένωση, χαμηλές αποδοχές και καθυστερήσεις στις προσλήψεις...",
+   "url": "https://www.alfavita.gr/ergasia/570036_maziki-exodos-apo-dimosio-eos-2027-poioi-paragontes-odigoyn-hiliades-ypalliloys-stin",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "06.12.2026 - 10:58 ΑΣΕΠ: Έρχεται προκήρυξη-μαμούθ για 3.700 θέσεις χωρίς πτυχίο Μόνιμο και αορίστου χρόνου προσωπικό ΔΕ σε ολόκληρη τη χώρα – Δεκάδες ειδικότητες για διοικητικούς,...",
+   "url": "https://www.alfavita.gr/ergasia/570794_asep-erhetai-prokiryxi-mamoyth-gia-3700-theseis-horis-ptyhio",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "Δήμος Κω: Αντίστροφη μέτρηση για τις 49 προσλήψεις",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96160_dimos-ko-antistrofi-metrisi-gia-tis-49-proslipseis",
+   "title": "06 Δεκ 2026 15:38 Το Δημοτικό Λιμενικό Ταμείο Πάρου - Αντιπάρου αναζητά προσωπικό Ποια είναι η ειδικότητα για τις προσλήψεις στο Δημοτικό Λιμενικό Ταμείο Πάρου - Αντιπάρου",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96185_dimotiko-limeniko-tameio-paroy-antiparoy-anazita-prosopiko",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "05 Δεκ 2026 17:52 Θάσος: Ανοικτές οι αιτήσεις για 50 προσλήψεις στο νησί Ποιες είναι οι ειδικότητες για τις 50 προσλήψεις στον Δήμο Θάσου",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96170_thasos-anoiktes-oi-aitiseis-gia-50-proslipseis-sto-nisi",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "05 Δεκ 2026 15:50 Άρτα: Προσλήψεις και με απολυτήριο λυκείου στον Δήμο Γεωργίου Καραϊσκάκη Ποιες είναι οι ειδικότητες για τις προσλήψεις στον Δήμο Γεωργίου Καραϊσκάκη",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96164_arta-proslipseis-kai-me-apolytirio-lykeioy-ston-dimo-georgioy-karaiskaki",
+   "title": "06 Δεκ 2026 04:30 ΑΣΕΠ: Τέλος χρόνου για 136 προσλήψεις στο Δημόσιο (ΠΕ, ΤΕ, ΔΕ και ΥΕ) Αναλυτικά όλες οι προκηρύξεις και οι προθεσμίες για τις 136 προσλήψεις",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96070_asep-telos-hronoy-gia-136-proslipseis-sto-dimosio-pe-te-de-kai-ye",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]
