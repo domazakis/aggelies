@@ -1,40 +1,160 @@
 {
- "imerominia": "2026-12-07",
+ "imerominia": "2026-12-08",
  "excluded": [
   {
+   "source": "workable",
+   "title": "Customer Support Specialist (Call Center)",
+   "url": "https://jobs.workable.com/view/sZDvXg95DGkhqHVWnCjmt6/customer-support-specialist-(call-center)-in-athens-at-flexcar",
+   "reason": "τηλεφωνικό κέντρο"
+  },
+  {
+   "source": "workable",
+   "title": "Operations Manager Kea Paradise",
+   "url": "https://jobs.workable.com/view/wMZSVdPNTNgLJHubkq9vCh/operations-manager-kea-paradise-in-athens-at-swot-hospitality-management-company",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
    "source": "jobfind",
-   "title": "Β' Μάγειρας",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2e3dcf4b-599b-4ce6-ab76-ea451a46054d/",
-   "reason": "εστίαση"
+   "title": "Marketing Assistant - Retail & Social Media - Delicious Food Hall",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/050ca042-7591-4d8d-ba65-367020b25823/",
+   "reason": "λιανική"
+  },
+  {
+   "source": "jobfind",
+   "title": "Promoters για Πολυεθνική Εταιρεία",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b62c6523-171e-48fc-b6b5-2ea6e7a34758/",
+   "reason": "πωλήσεις/promoter"
+  },
+  {
+   "source": "jobfind",
+   "title": "Sales Agent",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e1740da0-fb38-4602-bd8e-80118b97bc0e/",
+   "reason": "πωλήσεις"
+  },
+  {
+   "source": "jobfind",
+   "title": "Λογιστής",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/4bd1c927-b6d7-430b-bdfc-d815b844ddbf/",
+   "reason": "εκτός ρόλου"
+  },
+  {
+   "source": "jobfind",
+   "title": "Γυμναστής / Γυμνάστρια",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c9ef0f52-88b9-4c3e-ad64-25059e4f3cce/",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
+   "source": "jobfind",
+   "title": "Receptionist",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/96668014-9822-4c44-9601-d98018b2d80f/",
+   "reason": "τίτλος εκτός ρόλων"
   },
   {
    "source": "alfavita",
-   "title": "06.12.2026 - 22:40 Δύο δουλειές για έναν μισθό: Γιατί η δεύτερη εργασία γίνεται αναγκαιότητα για χιλιάδες εργαζομένους Τα στοιχεία από ΗΠΑ και Ευρώπη αποτυπώνουν μια νέα εργασιακή πραγματικότητα",
-   "url": "https://www.alfavita.gr/ergasia/570056_dyo-doyleies-gia-enan-mistho-giati-i-deyteri-ergasia-ginetai-anagkaiotita-gia",
+   "title": "08.12.2026 - 03:30 Απόφαση-«σταθμός»: Οι «συμβασιούχοι» δικαιούνται τους ίδιους μισθούς όπως και οι μόνιμοι! Απόφαση-«σταθμός» από το Εφετείο Αθηνών!",
+   "url": "https://www.alfavita.gr/ergasia/570915_apofasi-stathmos-oi-symbasioyhoi-dikaioyntai-toys-idioys-misthoys-opos-kai-oi",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "06.12.2026 - 22:00 Μαζική έξοδος από το Δημόσιο έως το 2027 – Ποιοι παράγοντες οδηγούν χιλιάδες υπαλλήλους στην αποχώρηση Συνταξιοδοτήσεις, επαγγελματική εξουθένωση, χαμηλές αποδοχές και καθυστερήσεις στις προσλήψεις...",
-   "url": "https://www.alfavita.gr/ergasia/570036_maziki-exodos-apo-dimosio-eos-2027-poioi-paragontes-odigoyn-hiliades-ypalliloys-stin",
+   "title": "08.12.2026 - 02:45 Δημόσιοι υπάλληλοι: Ποιες δουλειές θα μπορούν να κάνουν με τεχνητή νοημοσύνη (Οδηγός) Δημοσιεύθηκε ο νέος Οδηγός για την αξιοποίηση της παραγωγικής Τεχνητής Νοημοσύνης στο Δημόσιο",
+   "url": "https://www.alfavita.gr/ergasia/570958_dimosioi-ypalliloi-poies-doyleies-tha-mporoyn-na-kanoyn-me-tehniti-noimosyni-odigos",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "06.12.2026 - 10:58 ΑΣΕΠ: Έρχεται προκήρυξη-μαμούθ για 3.700 θέσεις χωρίς πτυχίο Μόνιμο και αορίστου χρόνου προσωπικό ΔΕ σε ολόκληρη τη χώρα – Δεκάδες ειδικότητες για διοικητικούς,...",
-   "url": "https://www.alfavita.gr/ergasia/570794_asep-erhetai-prokiryxi-mamoyth-gia-3700-theseis-horis-ptyhio",
+   "title": "08.12.2026 - 00:25 Δημόσιο το 2027 – Πότε αναμένονται οι αυξήσεις, ποιοι δικαιούνται το επίδομα Χριστουγέννων και πού θα γίνουν προσλήψεις Από τη μισθοδοσία Ιανουαρίου αναμένεται να φανεί η φοροελάφρυνση για τους τρίτεκν",
+   "url": "https://www.alfavita.gr/ergasia/570946_dimosio-2027-pote-anamenontai-oi-ayxiseis-poioi-dikaioyntai-epidoma-hristoygennon",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "07.12.2026 - 15:54 ΑΣΕΠ: Προκηρύξεις 8Κ, 9Κ για 4.000 διορισμούς ΠΕ,ΤΕ,ΔΕ - Πως δηλώνετε συμμετοχή Πώς θα κάνετε αίτηση στις προκηρύξεις 8Κ, 9Κ - 1132 μόνιμες θέσεις για ΑΜΕΑ και 3700 μόνιμες θέσεις...",
+   "url": "https://www.alfavita.gr/ergasia/570968_asep-prokiryxeis-8k-9k-gia-4000-diorismoys-petede-pos-dilonete-symmetohi",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "07.12.2026 - 15:02 ΑΣΕΠ 4ΓΒ/2026: Ανοίγουν 35 μόνιμες θέσεις σε ΑΣΕΠ και ΥΠΑ Δημοσιεύθηκε η προκήρυξη - Πότε ξεκινούν οι αιτήσεις",
+   "url": "https://www.alfavita.gr/ergasia/570959_asep-4gb/2026-anoigoyn-35-monimes-theseis-se-asep-kai-ypa",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "07.12.2026 - 13:01 ΑΒ Βασιλόπουλος: Νέες θέσεις εργασίας σε καταστήματα σε όλη την Ελλάδα – Ποιες ειδικότητες ζητούνται Νέες θέσεις εργασίας για υποψηφίους διαφορετικών ειδικοτήτων ανακοίνωσε η αλυσίδα σούπερ μάρκετ ΑΒ..",
+   "url": "https://www.alfavita.gr/ergasia/570927_ab-basilopoylos-nees-theseis-ergasias-se-katastimata-se-oli-tin-ellada-poies",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "07.12.2026 - 13:01 ΑΣΕΠ 1Ε/2026: Λίγες ώρες για τις αιτήσεις - Ποιοι συμμετέχουν Μέχρι αύριο το μεσημέρι οι αιτήσεις στην προκήρυξη 1Ε/2026 του ΑΣΕΠ",
+   "url": "https://www.alfavita.gr/ergasia/570926_asep-1e/2026-liges-ores-gia-tis-aitiseis-poioi-symmetehoyn",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "07.12.2026 - 08:51 ΑΣΕΠ - 1.866 προσλήψεις ΑμεΑ: Έτοιμη για Τυπογραφείο η προκήρυξη 8K/2026 Δημοσιεύεται η νέα προκήρυξη ΑΣΕΠ για άτομα με ποσοστό αναπηρίας τουλάχιστον 50%",
+   "url": "https://www.alfavita.gr/ergasia/570850_asep-1866-proslipseis-amea-etoimi-gia-typografeio-i-prokiryxi-8k/2026",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "07.12.2026 - 07:29 ΑΣΕΠ 1Κ/2024: Αλφαβητικός πίνακας για τις αθλητικές και ψυχοτεχνικές εξετάσεις Για τη στελέχωση της Δημοτικής Αστυνομίας",
+   "url": "https://www.alfavita.gr/ergasia/570838_asep-1k/2024-alfabitikos-pinakas-gia-tis-athlitikes-kai-psyhotehnikes-exetaseis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "07.12.2026 - 05:12 Προσλήψεις στο Δημόσιο το 2027: Πού θα γίνουν οι νέες 20.870 προσλήψεις προσωπικού Η Υγεία και η Τοπική Αυτοδιοίκηση συγκεντρώνουν 8.495 από τις 20.870 εγκρίσεις του ετήσιου...",
+   "url": "https://www.alfavita.gr/ergasia/570779_proslipseis-sto-dimosio-2027-poy-tha-ginoyn-oi-nees-20870-proslipseis-prosopikoy",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "06 Δεκ 2026 15:38 Το Δημοτικό Λιμενικό Ταμείο Πάρου - Αντιπάρου αναζητά προσωπικό Ποια είναι η ειδικότητα για τις προσλήψεις στο Δημοτικό Λιμενικό Ταμείο Πάρου - Αντιπάρου",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96185_dimotiko-limeniko-tameio-paroy-antiparoy-anazita-prosopiko",
+   "title": "07 Δεκ 2026 19:59 Καρδίτσα: Σε προσλήψεις προχωρά ο Δήμος Σοφάδων Ποιες είναι οι ειδικότητες για τις προσλήψεις στον Δήμο Σοφάδων",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96247_karditsa-se-proslipseis-prohora-o-dimos-sofadon",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "06 Δεκ 2026 04:30 ΑΣΕΠ: Τέλος χρόνου για 136 προσλήψεις στο Δημόσιο (ΠΕ, ΤΕ, ΔΕ και ΥΕ) Αναλυτικά όλες οι προκηρύξεις και οι προθεσμίες για τις 136 προσλήψεις",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96070_asep-telos-hronoy-gia-136-proslipseis-sto-dimosio-pe-te-de-kai-ye",
+   "title": "07 Δεκ 2026 18:35 Παιδικοί σταθμοί: Προσλήψεις ανακοίνωσε ο Δήμος Κιλκίς Ποιες είναι οι ειδικότητες για τις προσλήψεις στον Δήμο Κιλκίς",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96244_paidikoi-stathmoi-proslipseis-anakoinose-o-dimos-kilkis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "07 Δεκ 2026 16:49 Δήμος Θάσου: 50 προσλήψεις και με απολυτήριο γυμνασίου - Μέχρι πότε οι αιτήσεις Πού κάνετε αίτηση",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96235_dimos-thasoy-50-proslipseis-kai-me-apolytirio-gymnasioy-mehri-pote-oi",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "07 Δεκ 2026 16:00 Δήμος Λουτρακίου - Περαχώρας - Αγίων Θεοδώρων: 20 προσλήψεις χωρίς πτυχίο - Μέχρι πότε οι αιτήσεις Οι ζητούμενες ειδικότητες",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96231_dimos-loytrakioy-perahoras-agion-theodoron-20-proslipseis-horis-ptyhio",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "07 Δεκ 2026 14:33 ΟΣΥ: Προσλήψεις οδηγών λεωφορείων - Τα τυπικά προσόντα Πού κάνετε αίτηση για την προκήρυξη που δημοσίευσε η εταιρεία Οδικές Συγκοινωνίες Μον. ΑΕ",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96225_osy-proslipseis-odigon-leoforeion-ta-typika-prosonta",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "07 Δεκ 2026 11:35 Αττική: Άνοιξαν 33 θέσεις στον Δήμο Σπάτων – Αρτέμιδος Θέσεις εργασίας στο Δημοτικό Ωδείο του Δήμου Σπάτων – Αρτέμιδος",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96209_attiki-anoixan-33-theseis-ston-dimo-spaton-artemidos",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "07 Δεκ 2026 11:34 Δήμος Μάνδρας - Ειδυλλίας: Νέες προσλήψεις σε παιδικούς σταθμούς Οι ζητούμενες ειδικότητες",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96208_dimos-mandras-eidyllias-nees-proslipseis-se-paidikoys-stathmoys",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "07 Δεκ 2026 05:00 Προσλήψεις σε βρεφονηπιακούς σταθμούς: Οι 72 θέσεις σε τέσσερις Δήμους Οι διαθέσιμες θέσεις ανέρχονται σε 72 και αφορούν τους Δήμους Πολυγύρου, Ρόδου, Λαγκαδά και...",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96189_proslipseis-se-brefonipiakoys-stathmoys-oi-72-theseis-se-tesseris-dimoys",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]

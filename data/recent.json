@@ -1,34 +1,40 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-06T21:26+00:00",
+ "enimerosi": "2026-12-08T03:05+00:00",
  "proti_ektelesi": false,
  "listings": [
   {
    "source": "workable",
-   "id": "57335c82-953c-4bbf-8592-9ca80a84cb37",
-   "title": "Senior CRM & Marketing Automation Specialist",
-   "company": "INTERAMERICAN HELLENIC LIFE INSURANCE COMPANY S.A.",
-   "location": "Athens, Central Athens",
-   "posted": "2026-12-03",
+   "id": "d34fc034-7b1e-4d9a-b939-041eaecb4b8e",
+   "title": "Marketing Intelligence Specialist | Marketing",
+   "company": "Up Hellas",
+   "location": "Athens, Attica",
+   "posted": "2026-12-07",
    "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/bLxeAxKu8nP31uUQdFekcn/senior-crm-%26-marketing-automation-specialist-in-athens-at-interamerican-hellenic-life-insurance-company-s.a.",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/s6r2T91ewGfCxeLY62H3Ej/hybrid-marketing-intelligence-specialist-%7C-marketing-in-athens-at-up-hellas",
    "apply": [
-    "https://jobs.workable.com/view/bLxeAxKu8nP31uUQdFekcn/senior-crm-%26-marketing-automation-specialist-in-athens-at-interamerican-hellenic-life-insurance-company-s.a./apply"
+    "https://jobs.workable.com/view/s6r2T91ewGfCxeLY62H3Ej/hybrid-marketing-intelligence-specialist-%7C-marketing-in-athens-at-up-hellas/apply"
    ],
-   "first_seen": "2026-12-05",
-   "detail_file": "data/details/workable/57335c82-953c-4bbf-8592-9ca80a84cb37.md",
-   "text_chars": 3618
+   "first_seen": "2026-12-08",
+   "detail_file": "data/details/workable/d34fc034-7b1e-4d9a-b939-041eaecb4b8e.md",
+   "text_chars": 4125
   },
   {
-   "source": "jobfind",
-   "id": "71491afb-306e-4c7d-9822-eff20486fa00",
-   "title": "ΥΠΑΛΛΗΛΟΣ ΔΙΑΧΕΙΡΙΣΗΣ SOCIAL MEDIA & ΨΗΦΙΑΚΗΣ ΕΠΙΚΟΙΝΩΝΙΑΣ",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΣΥΝΤΑΓΜΑ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/71491afb-306e-4c7d-9822-eff20486fa00/",
-   "first_seen": "2026-12-05",
-   "detail_file": "data/details/jobfind/71491afb-306e-4c7d-9822-eff20486fa00.md",
-   "text_chars": 2878
+   "source": "alfavita",
+   "id": "570899",
+   "title": "07.12.2026 - 11:39 Αποσπάσεις στη Γ.Γ. Επικοινωνίας και Ενημέρωσης - «Τρέχουν» οι αιτήσεις Πρόσκληση σε δημοσίους υπαλλήλους για απόσπαση στη Διεύθυνση Εποπτείας Μέσων Ενημέρωσης - Οι...",
+   "url": "https://www.alfavita.gr/ergasia/570899_apospaseis-sti-gg-epikoinonias-kai-enimerosis-trehoyn-oi-aitiseis",
+   "apply": [
+    "mailto:"
+   ],
+   "emails": [
+    "protokollo@government.gr",
+    "apospaseis@media.gov.gr"
+   ],
+   "first_seen": "2026-12-08",
+   "detail_file": "data/details/alfavita/570899.md",
+   "text_chars": 5532
   }
  ]
 }
