@@ -1,8 +1,68 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-09T00:14+00:00",
+ "enimerosi": "2026-12-10T04:22+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "d21f3b45-d8d7-49dd-bac0-e7b29f1afddf",
+   "title": "Team Building Events Executive",
+   "company": "Event Plus",
+   "location": "Kallithea, Attica",
+   "posted": "2026-12-09",
+   "employment": "Full-time",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/rWUUggoJCX6vvAJNHEhq3c/hybrid-team-building-events-executive-in-kallithea-at-event-plus",
+   "apply": [
+    "https://jobs.workable.com/view/rWUUggoJCX6vvAJNHEhq3c/hybrid-team-building-events-executive-in-kallithea-at-event-plus/apply"
+   ],
+   "first_seen": "2026-12-10",
+   "detail_file": "data/details/workable/d21f3b45-d8d7-49dd-bac0-e7b29f1afddf.md",
+   "text_chars": 1787
+  },
+  {
+   "source": "workable",
+   "id": "1dd5f9c0-ad18-4a71-a3d7-16eb92c726da",
+   "title": "Digital Media Manager (Performance)",
+   "company": "Sleed",
+   "location": "Athens, Attica",
+   "posted": "2026-12-09",
+   "employment": "Full-time",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/4FFQKttoF5s51u2cPMZ1kU/hybrid-digital-media-manager-(performance)-in-athens-at-sleed",
+   "apply": [
+    "https://jobs.workable.com/view/4FFQKttoF5s51u2cPMZ1kU/hybrid-digital-media-manager-(performance)-in-athens-at-sleed/apply"
+   ],
+   "first_seen": "2026-12-10",
+   "detail_file": "data/details/workable/1dd5f9c0-ad18-4a71-a3d7-16eb92c726da.md",
+   "text_chars": 5470
+  },
+  {
+   "source": "jobfind",
+   "id": "ef3f6e56-2b34-4fbf-b2bb-7d1c11714299",
+   "title": "Public Area Coordinator - 91 Athens Riviera",
+   "location": "91 Athens Riviera - ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΒΟΥΛΑ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/ef3f6e56-2b34-4fbf-b2bb-7d1c11714299/",
+   "apply": [
+    "https://apply.workable.com/j/7C3DEC94D9"
+   ],
+   "first_seen": "2026-12-10",
+   "detail_file": "data/details/jobfind/ef3f6e56-2b34-4fbf-b2bb-7d1c11714299.md",
+   "text_chars": 4546
+  },
+  {
+   "source": "jobfind",
+   "id": "abbee257-5ea8-457d-906b-fbc9856e71ed",
+   "title": "Guest Relations Executive | Conrad Athens The Ilisian",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΙΛΙΣΙΑ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/abbee257-5ea8-457d-906b-fbc9856e71ed/",
+   "apply": [
+    "https://apply.workable.com/j/2F0B3F346A"
+   ],
+   "first_seen": "2026-12-10",
+   "detail_file": "data/details/jobfind/abbee257-5ea8-457d-906b-fbc9856e71ed.md",
+   "text_chars": 3640
+  },
   {
    "source": "workable",
    "id": "d9e31202-d700-476e-8f66-a0c391918098",
