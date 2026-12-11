@@ -1,8 +1,50 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-10T04:22+00:00",
+ "enimerosi": "2026-12-11T06:44+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "68729845-b9db-4c2d-bc51-4a27dd4db6a4",
+   "title": "Project Manager, COGS & SCADA",
+   "company": "Power Factors",
+   "location": "Athens, Attica",
+   "posted": "2026-12-10",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/dU4EdpXLA8UqqsVZocqYYC/hybrid-project-manager%2C-cogs-%26-scada-in-athens-at-power-factors",
+   "apply": [
+    "https://jobs.workable.com/view/dU4EdpXLA8UqqsVZocqYYC/hybrid-project-manager%2C-cogs-%26-scada-in-athens-at-power-factors/apply"
+   ],
+   "first_seen": "2026-12-11",
+   "detail_file": "data/details/workable/68729845-b9db-4c2d-bc51-4a27dd4db6a4.md",
+   "text_chars": 6928
+  },
+  {
+   "source": "workable",
+   "id": "8897faad-18b8-47db-8a34-c82ffa9883cf",
+   "title": "Process & Project Management Assistant",
+   "company": "KORRES NATURAL PRODUCTS",
+   "location": "Kifisia, Attica",
+   "posted": "2026-12-10",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/hSi9ZqdrBJnxvYpEkmzhpi/hybrid-process-%26-project-management-assistant-in-kifisia-at-korres-natural-products",
+   "apply": [
+    "https://jobs.workable.com/view/hSi9ZqdrBJnxvYpEkmzhpi/hybrid-process-%26-project-management-assistant-in-kifisia-at-korres-natural-products/apply"
+   ],
+   "first_seen": "2026-12-11",
+   "detail_file": "data/details/workable/8897faad-18b8-47db-8a34-c82ffa9883cf.md",
+   "text_chars": 1280
+  },
+  {
+   "source": "jobfind",
+   "id": "9db746a0-e408-48bc-be46-57e67b3243e0",
+   "title": "Υπάλληλος Συντονισμού Πτήσεων",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΑΕΡΟΔΡΟΜΙΟ ΕΛ. ΒΕΝΙΖΕΛΟΣ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/9db746a0-e408-48bc-be46-57e67b3243e0/",
+   "first_seen": "2026-12-11",
+   "detail_file": "data/details/jobfind/9db746a0-e408-48bc-be46-57e67b3243e0.md",
+   "text_chars": 1224
+  },
   {
    "source": "workable",
    "id": "d21f3b45-d8d7-49dd-bac0-e7b29f1afddf",
@@ -134,39 +176,6 @@
    "first_seen": "2026-12-09",
    "detail_file": "data/details/alfavita/571163.md",
    "text_chars": 6143
-  },
-  {
-   "source": "workable",
-   "id": "d34fc034-7b1e-4d9a-b939-041eaecb4b8e",
-   "title": "Marketing Intelligence Specialist | Marketing",
-   "company": "Up Hellas",
-   "location": "Athens, Attica",
-   "posted": "2026-12-07",
-   "employment": "Full-time",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/s6r2T91ewGfCxeLY62H3Ej/hybrid-marketing-intelligence-specialist-%7C-marketing-in-athens-at-up-hellas",
-   "apply": [
-    "https://jobs.workable.com/view/s6r2T91ewGfCxeLY62H3Ej/hybrid-marketing-intelligence-specialist-%7C-marketing-in-athens-at-up-hellas/apply"
-   ],
-   "first_seen": "2026-12-08",
-   "detail_file": "data/details/workable/d34fc034-7b1e-4d9a-b939-041eaecb4b8e.md",
-   "text_chars": 4125
-  },
-  {
-   "source": "alfavita",
-   "id": "570899",
-   "title": "07.12.2026 - 11:39 Αποσπάσεις στη Γ.Γ. Επικοινωνίας και Ενημέρωσης - «Τρέχουν» οι αιτήσεις Πρόσκληση σε δημοσίους υπαλλήλους για απόσπαση στη Διεύθυνση Εποπτείας Μέσων Ενημέρωσης - Οι...",
-   "url": "https://www.alfavita.gr/ergasia/570899_apospaseis-sti-gg-epikoinonias-kai-enimerosis-trehoyn-oi-aitiseis",
-   "apply": [
-    "mailto:"
-   ],
-   "emails": [
-    "protokollo@government.gr",
-    "apospaseis@media.gov.gr"
-   ],
-   "first_seen": "2026-12-08",
-   "detail_file": "data/details/alfavita/570899.md",
-   "text_chars": 5532
   }
  ]
 }
