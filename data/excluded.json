@@ -1,136 +1,124 @@
 {
- "imerominia": "2026-12-11",
+ "imerominia": "2026-12-12",
  "excluded": [
   {
    "source": "workable",
-   "title": "Specialist, MICE Sales, Costa Navarino (2027)",
-   "url": "https://jobs.workable.com/view/tqMx5VGq3vq2QTKV57yi7o/specialist%2C-mice-sales%2C-costa-navarino-(2027)-in-athens-at-costa-navarino",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Account Manager",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/1a58bbb5-3517-44f3-8506-0829566f28f1/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Εξωτερικός Πωλητής (FTTH) - Νομός Αττικής",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/0c556ab8-6896-4a8c-8321-859949b7c502/",
-   "reason": "πωλήσεις/λιανική"
-  },
-  {
-   "source": "jobfind",
-   "title": "Προσωπικό Ασφαλείας (Security) - Διεθνής Αερολιμένας Αθηνών",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/001b499d-0c7f-4210-9e54-05e005b92da3/",
+   "title": "Embedded DSP Engineer",
+   "url": "https://jobs.workable.com/view/j2jqNzzDX8tbsPNnGtjVzM/hybrid-embedded-dsp-engineer-in-koropi-at-intracom-defense",
    "reason": "εκτός ρόλου"
   },
   {
-   "source": "jobfind",
-   "title": "Tour Leader (Ξεναγός)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e3f6a5bc-a710-4044-a4ae-02ade48a7978/",
+   "source": "workable",
+   "title": "Sales Consultant",
+   "url": "https://jobs.workable.com/view/giGZaVwdXw7bbLXbSUKJ4z/sales-consultant-in-athens-at-flexcar",
    "reason": "τίτλος εκτός ρόλων"
   },
   {
-   "source": "alfavita",
-   "title": "11.12.2026 - 05:15 ΕΔΟΕΑΠ: Επίδομα έως 200 ευρώ τον μήνα για παιδιά μονογονεϊκών οικογενειών - Πώς θα το πάρετε Τα εισοδηματικά κριτήρια",
-   "url": "https://www.alfavita.gr/ergasia/571310_edoeap-epidoma-eos-200-eyro-ton-mina-gia-paidia-monogoneikon-oikogeneion-pos-tha",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+   "source": "workable",
+   "title": "IT Project Manager",
+   "url": "https://jobs.workable.com/view/rSUpWs84ffdmiCeotu6Adz/hybrid-it-project-manager-in-athens-at-blend-technologies-s.a.",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
+   "source": "workable",
+   "title": "Technical Product Manager",
+   "url": "https://jobs.workable.com/view/gHp1dTM55SQyoemVxpBnAR/hybrid-technical-product-manager-in-gerakas-at-upstream",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
+   "source": "workable",
+   "title": "Senior Product Manager (Telco)",
+   "url": "https://jobs.workable.com/view/81DzeMYGA1EBCBu6ZaSDAV/hybrid-senior-product-manager-(telco)-in-athens-at-volton",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
+   "source": "workable",
+   "title": "Junior Acquisition Operations Specialist",
+   "url": "https://jobs.workable.com/view/acyhCnGsiESq4viUa9PQUe/hybrid-junior-acquisition-operations-specialist-in-athens-at-campe%CF%8Cn-gaming",
+   "reason": "entry level/junior"
+  },
+  {
+   "source": "jobfind",
+   "title": "Senior Key Account Manager – Energy Solutions",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e3c05521-6029-4559-b25f-c3eadf62af98/",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
+   "source": "jobfind",
+   "title": "Sous Chef - 91 Athens Riviera",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/20e5ccc1-0b67-404d-8bd8-383c775c5bb7/",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
+   "source": "jobfind",
+   "title": "Καμαριέρα",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2345cfca-02bb-4564-a082-1f6bbcedbfaf/",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
+   "source": "jobfind",
+   "title": "Reservation Agent / Υπάλληλος Κρατήσεων (Αθήνα)",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/5268ca11-3089-4027-b431-043a96098016/",
+   "reason": "τηλεφωνικό κέντρο"
   },
   {
    "source": "alfavita",
-   "title": "10.12.2026 - 14:19 ΔΥΠΑ: Ανοίγουν 500 προσλήψεις ανέργων στο Δημόσιο με μισθό 1.120 ευρώ Νέο πρόγραμμα της Δημόσιας Υπηρεσίας Απασχόλησης (ΔΥΠΑ) για ανέργους ηλικίας 55 ετών και άνω",
-   "url": "https://www.alfavita.gr/ergasia/571492_dypa-anoigoyn-500-proslipseis-anergon-sto-dimosio-me-mistho-1120-eyro",
+   "title": "12.12.2026 - 04:00 ΑΣΕΠ: Μόνιμες προσλήψεις σε ΚΕΠ για Άτομα με Αναπηρία Μόνιμες θέσεις σε ΚΕΠ περιλαμβάνει, μεταξύ άλλων, η προκήρυξη 8Κ/2026 του ΑΣΕΠ",
+   "url": "https://www.alfavita.gr/ergasia/571606_asep-monimes-proslipseis-se-kep-gia-atoma-me-anapiria",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "10.12.2026 - 13:07 Δημόσιο: Στα 3,9 δισ. ευρώ τα ληξιπρόθεσμα χρέη – Πρεμιέρα για την πλατφόρμα «Συνέπεια» Στα 3,904 δισ. ευρώ οι ληξιπρόθεσμες οφειλές",
-   "url": "https://www.alfavita.gr/ergasia/571477_dimosio-sta-39-dis-eyro-ta-lixiprothesma-hrei-premiera-gia-tin-platforma-synepeia",
+   "title": "12.12.2026 - 01:23 Δημόσιο: Έρχονται 50.064 προσλήψεις το 2027 – Πόσες θα είναι μόνιμες και πόσες εποχικές Εγκρίθηκε ο προγραμματισμός προσλήψεων για τη νέα χρονιά, με περισσότερες από 20.600 θέσεις...",
+   "url": "https://www.alfavita.gr/ergasia/571671_dimosio-erhontai-50064-proslipseis-2027-poses-tha-einai-monimes-kai-poses-epohikes",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "10.12.2026 - 12:51 ΔΥΠΑ: Θέσεις εργασίας για κτηνιάτρους στην Ολλανδία με μισθό έως 6.275 ευρώ – Πότε ξεκινούν οι αιτήσεις Τα καθήκοντα των κτηνιάτρων στην Ολλανδία",
-   "url": "https://www.alfavita.gr/ergasia/571473_dypa-theseis-ergasias-gia-ktiniatroys-stin-ollandia-me-mistho-eos-6275-eyro-pote",
+   "title": "11.12.2026 - 23:00 Απόλυση: Πώς υπολογίζεται η αποζημίωση και πότε μπορεί να καταβληθεί σε δόσεις Από δύο έως και δώδεκα μισθούς προβλέπει το βασικό σύστημα αποζημιώσεων, ανάλογα με τα χρόνια...",
+   "url": "https://www.alfavita.gr/ergasia/570471_apolysi-pos-ypologizetai-i-apozimiosi-kai-pote-mporei-na-katablithei-se-doseis",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "10.12.2026 - 12:17 Λαμία: Προσλήψεις σε δημοτικούς παιδικούς και βρεφονηπιακούς σταθμούς Αναλυτικά η προκήρυξη και οι ειδικότητες",
-   "url": "https://www.alfavita.gr/ergasia/571466_lamia-proslipseis-se-dimotikoys-paidikoys-kai-brefonipiakoys-stathmoys",
+   "title": "11.12.2026 - 18:52 Κατώτατος μισθός: Στα 960 ευρώ το 2027 και στα 1.000 ευρώ το 2028 – Όλο το σχέδιο Πιερρακάκη Τον οδικό χάρτη για τις αυξήσεις στις αποδοχές, τις φοροελαφρύνσεις και τη στήριξη των νοικοκυριών...",
+   "url": "https://www.alfavita.gr/ergasia/571664_katotatos-misthos-sta-960-eyro-2027-kai-sta-1000-eyro-2028-olo-shedio-pierrakaki",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "10.12.2026 - 11:02 ΔΥΠΑ: Αναρτήθηκαν οι αναμορφωμένοι πίνακες ΣΟΧ2-2026 για τους Βρεφονηπιακούς Σταθμούς Οι πίνακες αφορούν 75 θέσεις προσωπικού με συμβάσεις εργασίας ορισμένου χρόνου στους Βρεφονηπιακούς...",
-   "url": "https://www.alfavita.gr/ergasia/571451_dypa-anartithikan-oi-anamorfomenoi-pinakes-soh2-2026-gia-toys-brefonipiakoys",
+   "title": "11.12.2026 - 17:46 «Παραλύει» για τρεις ημέρες το Υπουργείο Εξωτερικών: Απεργία από 14 έως 16 Δεκεμβρίου – Τι ζητούν οι εργαζόμενοι Τρεις σύλλογοι υπαλλήλων προχωρούν σε 72ωρη κινητοποίηση, διεκδικώντας την ένταξή τους σ",
+   "url": "https://www.alfavita.gr/ergasia/571660_paralyei-gia-treis-imeres-ypoyrgeio-exoterikon-apergia-apo-14-eos-16-dekembrioy-ti",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "10.12.2026 - 09:41 Το ΑΣΕΠ φέρνει τους φοιτητές πιο κοντά στις προσλήψεις στο Δημόσιο Πρεμιέρα στο Πανεπιστήμιο Θεσσαλίας για το νέο πιλοτικό πρόγραμμα ΑΣΕΠUniConnect",
-   "url": "https://www.alfavita.gr/ergasia/571427_asep-fernei-toys-foitites-pio-konta-stis-proslipseis-sto-dimosio",
+   "title": "11.12.2026 - 13:05 Πυροσβεστική: 44 προσλήψεις χειριστών και τεχνικών εναέριων μέσων Οι αιτήσεις ξεκινούν τη Δευτέρα, 21 Δεκεμβρίου 2026",
+   "url": "https://www.alfavita.gr/ergasia/571618_pyrosbestiki-44-proslipseis-heiriston-kai-tehnikon-enaerion-meson",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "10.12.2026 - 08:59 Διαγωνισμός ΕΣΔι - Δικαστήρια: Ξεκινούν σήμερα οι εγγραφές των 266 επιτυχόντων Οι επιτυχόντες πρέπει να υποβάλλουν ηλεκτρονικά τρία νέα δικαιολογητικά",
-   "url": "https://www.alfavita.gr/ergasia/571418_diagonismos-esdi-dikastiria-xekinoyn-simera-oi-eggrafes-ton-266-epityhonton",
+   "title": "11.12.2026 - 10:58 Προσλήψεις στους παιδικούς σταθμούς του Δήμου Ηρακλείου Αττικής Αναλυτικά η προκήρυξη και οι ειδικότητες",
+   "url": "https://www.alfavita.gr/ergasia/571599_proslipseis-stoys-paidikoys-stathmoys-toy-dimoy-irakleioy-attikis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "11.12.2026 - 08:55 Δημόσιο: 20.720 μόνιμες προσλήψεις το 2027 - Πώς κατανέμονται (πίνακες) Το υπουργείο Εσωτερικών ενέκρινε τους πίνακες με τον προγραμματισμό προσλήψεων για το 2027 στο...",
+   "url": "https://www.alfavita.gr/ergasia/571577_dimosio-20720-monimes-proslipseis-2027-pos-katanemontai-pinakes",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "11 Δεκ 2026 05:30 Δημόσιο: 462 προσλήψεις και χωρίς πτυχίο μέσω 12 προκηρύξεων - Πού κάνετε αίτηση Πρόκειται για θέσεις εργασίας οι οποίες θα στελεχώσουν Δήμους της χώρας, τη ΔΥΠΑ, την ΟΣΥ, το ΑΣΕΠ,...",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96383_dimosio-462-proslipseis-kai-horis-ptyhio-meso-12-prokiryxeon-poy-kanete",
+   "title": "11 Δεκ 2026 13:11 Νέα προκήρυξη ΑΣΕΠ: 44 προσλήψεις στο Πυροσβεστικό Σώμα Η κατανομή των θέσεων, τα προσόντα και η προθεσμία των αιτήσεων για προσλήψεις στην Πυροσβεστική",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96448_nea-prokiryxi-asep-44-proslipseis-sto-pyrosbestiko-soma",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "11 Δεκ 2026 05:00 Άνοιξαν 154 προσλήψεις και με απολυτήριο λυκείου στο Δημόσιο Οι προσλήψεις αφορούν, μεταξύ άλλων, στον ΟΦΥΠΕΚΑ, τον Δήμο Ασπροπύργου, το Νομικό Πρόσωπο Δημοσίου...",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96351_anoixan-154-proslipseis-kai-me-apolytirio-lykeioy-sto-dimosio",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "10 Δεκ 2026 16:51 Δήμος Ασπροπύργου: 59 προσλήψεις και χωρίς πτυχίο - Μέχρι πότε οι αιτήσεις Οι ζητούμενες ειδικότητες",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96412_dimos-aspropyrgoy-59-proslipseis-kai-horis-ptyhio-mehri-pote-oi-aitiseis",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "10 Δεκ 2026 16:00 Δήμος Θάσου: Τέλος χρόνου για 50 προσλήψεις χωρίς πτυχίο Οι αιτήσεις λήγουν αύριο Παρασκευή, 11 Δεκεμβρίου",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96410_dimos-thasoy-telos-hronoy-gia-50-proslipseis-horis-ptyhio",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "10 Δεκ 2026 13:28 Αττική: Προσλήψεις χωρίς πτυχίο στον Δήμο Ηρακλείου Θέσεις εργασίας για απόφοιτους λυκείου και γυμνασίου στον Δήμο Ηρακλείου Αττικής",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96398_attiki-proslipseis-horis-ptyhio-ston-dimo-irakleioy",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "10 Δεκ 2026 13:23 ΑΣΕΠ: Η Περιφερειακή Ενότητα Θεσσαλονίκης προσλαμβάνει κτηνιάτρους Πού κάνετε αίτηση",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96397_asep-i-perifereiaki-enotita-thessalonikis-proslambanei-ktiniatroys",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "10 Δεκ 2026 12:38 Προσλήψεις στον Κοινωνικός Οργανισμός Δήμου Πατρέων - Άνοιξαν οι αιτήσεις Οι ειδικότητες που ζητούνται και η προθεσμία υποβολής των αιτήσεων",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96393_proslipseis-ston-koinonikos-organismos-dimoy-patreon-anoixan-oi-aitiseis",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "10 Δεκ 2026 12:32 Δήμος Δράμας: Νέες θέσεις εργασίας - Πού κάνετε αίτηση Οι ζητούμενες ειδικότητες",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96392_dimos-dramas-nees-theseis-ergasias-poy-kanete-aitisi",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "10 Δεκ 2026 05:00 Δημόσιο: 72 θέσεις εργασίας στην Αττική – Σε ποιους Δήμους γίνονται οι προσλήψεις Οι προσλήψεις αφορούν τρεις Δήμους της Αττικής και συγκεκριμένα τους Δήμους Ασπροπύργου, Νέας...",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96350_dimosio-72-theseis-ergasias-stin-attiki-se-poioys-dimoys-ginontai-oi",
+   "title": "11 Δεκ 2026 11:54 Αττική: 11 προσλήψεις με απολυτήριο γυμνασίου στον Δήμο Ηρακλείου Θέσεις εργασίας για απόφοιτους γυμνασίου στον Δήμο Ηρακλείου",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96441_attiki-11-proslipseis-me-apolytirio-gymnasioy-ston-dimo-irakleioy",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]

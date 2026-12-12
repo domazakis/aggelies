@@ -1,8 +1,28 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-11T06:44+00:00",
+ "enimerosi": "2026-12-12T06:40+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "069ece00-9e8c-462b-99d8-5d7512585251",
+   "title": "Communications & Content Manager",
+   "company": "Mitsis Group",
+   "location": "Galatsi, Attica",
+   "posted": "2026-12-11",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/1Pq6n3mwgwjSFXswcFkb5Z/communications-%26-content-manager-in-galatsi-at-mitsis-group",
+   "apply": [
+    "https://jobs.workable.com/view/1Pq6n3mwgwjSFXswcFkb5Z/communications-%26-content-manager-in-galatsi-at-mitsis-group/apply"
+   ],
+   "emails": [
+    "career@mitsis.com"
+   ],
+   "first_seen": "2026-12-12",
+   "detail_file": "data/details/workable/069ece00-9e8c-462b-99d8-5d7512585251.md",
+   "text_chars": 4335
+  },
   {
    "source": "workable",
    "id": "68729845-b9db-4c2d-bc51-4a27dd4db6a4",
@@ -104,78 +124,6 @@
    "first_seen": "2026-12-10",
    "detail_file": "data/details/jobfind/abbee257-5ea8-457d-906b-fbc9856e71ed.md",
    "text_chars": 3640
-  },
-  {
-   "source": "workable",
-   "id": "d9e31202-d700-476e-8f66-a0c391918098",
-   "title": "Brand, Creative & Communications Manager, Fintech",
-   "company": "Optasia",
-   "location": "Athens, Attica",
-   "posted": "2026-12-08",
-   "employment": "Full-time",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/sUwuk3vA3HMqdG7CKnKBhC/hybrid-brand%2C-creative-%26-communications-manager%2C-fintech-in-athens-at-optasia",
-   "apply": [
-    "https://jobs.workable.com/view/sUwuk3vA3HMqdG7CKnKBhC/hybrid-brand%2C-creative-%26-communications-manager%2C-fintech-in-athens-at-optasia/apply"
-   ],
-   "first_seen": "2026-12-09",
-   "detail_file": "data/details/workable/d9e31202-d700-476e-8f66-a0c391918098.md",
-   "text_chars": 6155
-  },
-  {
-   "source": "workable",
-   "id": "ee8013e3-7412-4aef-bb7e-6e094fa751a1",
-   "title": "Marketing Executive",
-   "company": "Grecotel",
-   "location": "Athens, Attica",
-   "posted": "2026-12-08",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/vsahcksDLf9epjKXEsJth6/marketing-executive-in-athens-at-grecotel",
-   "apply": [
-    "https://jobs.workable.com/view/vsahcksDLf9epjKXEsJth6/marketing-executive-in-athens-at-grecotel/apply"
-   ],
-   "first_seen": "2026-12-09",
-   "detail_file": "data/details/workable/ee8013e3-7412-4aef-bb7e-6e094fa751a1.md",
-   "text_chars": 2685
-  },
-  {
-   "source": "workable",
-   "id": "5dc17e99-4841-4f35-a4eb-985a0d09c384",
-   "title": "Senior Project Manager",
-   "company": "Hatzi Filax Group",
-   "location": "Athens, Attica",
-   "posted": "2026-12-08",
-   "employment": "Contract",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/czugVQybCRq1sQh5wSHZRw/senior-project-manager-in-athens-at-hatzi-filax-group",
-   "apply": [
-    "https://jobs.workable.com/view/czugVQybCRq1sQh5wSHZRw/senior-project-manager-in-athens-at-hatzi-filax-group/apply"
-   ],
-   "first_seen": "2026-12-09",
-   "detail_file": "data/details/workable/5dc17e99-4841-4f35-a4eb-985a0d09c384.md",
-   "text_chars": 2787
-  },
-  {
-   "source": "proson",
-   "id": "96294",
-   "title": "Νέα προκήρυξη από το Φεστιβάλ Κινηματογράφου Θεσσαλονίκης - 130 νέες προσλήψεις",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96294_nea-prokiryxi-apo-festibal-kinimatografoy-thessalonikis-130-nees",
-   "first_seen": "2026-12-09",
-   "detail_file": "data/details/proson/96294.md",
-   "text_chars": 5351
-  },
-  {
-   "source": "alfavita",
-   "id": "571163",
-   "title": "08.12.2026 - 16:17 Φεστιβάλ Κινηματογράφου Θεσσαλονίκης: Άνοιξαν 130 νέες προσλήψεις Θέσεις εργασίας για απόφοιτους ΑΕΙ, ΤΕΙ και λυκείου στο 29ο Διεθνές Φεστιβάλ Ντοκιμαντέρ...",
-   "url": "https://www.alfavita.gr/ergasia/571163_festibal-kinimatografoy-thessalonikis-anoixan-130-nees-proslipseis",
-   "apply": [
-    "mailto:"
-   ],
-   "first_seen": "2026-12-09",
-   "detail_file": "data/details/alfavita/571163.md",
-   "text_chars": 6143
   }
  ]
 }
