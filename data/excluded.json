@@ -1,34 +1,28 @@
 {
- "imerominia": "2026-12-13",
+ "imerominia": "2026-12-14",
  "excluded": [
   {
-   "source": "jobfind",
-   "title": "Promoters σε Καταστήματα στην Αθήνα, Εργασία κοντά στο σπίτι σου",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/819981f9-9eb8-40e3-9a21-eae02ddf2fd2/",
-   "reason": "πωλήσεις/promoter"
-  },
-  {
-   "source": "jobfind",
-   "title": "Δημοσιογράφος – Vidcast Host / Συνομιλήτρια",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/3ee3d8ce-d720-4270-984a-0a306b3f27ad/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
    "source": "proson",
-   "title": "Αντίστροφη μέτρηση για 59 προσλήψεις σε παιδικούς σταθμούς στον Δήμο Ασπροπύργου",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96468_antistrofi-metrisi-gia-59-proslipseis-se-paidikoys-stathmoys-ston-dimo",
+   "title": "13 Δεκ 2026 16:35 Εφορεία Αρχαιοτήτων Τρικάλων: Προσλήψεις και με απολυτήριο γυμνασίου Ποιες είναι οι ειδικότητες για τις προσλήψεις στην Εφορεία Αρχαιοτήτων Τρικάλων",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96501_eforeia-arhaiotiton-trikalon-proslipseis-kai-me-apolytirio-gymnasioy",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "12 Δεκ 2026 13:33 Προσλήψεις πτυχιούχων ανακοίνωσε η Εφορεία Αρχαιοτήτων Χίου Ποιες είναι οι ειδικότητες για τις προσλήψεις στην Εφορεία Αρχαιοτήτων Χίου",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96474_proslipseis-ptyhioyhon-anakoinose-i-eforeia-arhaiotiton-hioy",
+   "title": "13 Δεκ 2026 15:57 Προσλήψεις στην Εφορεία Αρχαιοτήτων Λέσβου - Οι ειδικότητες Πώς θα υποβάλετε αίτηση για τις προσλήψεις στην Εφορεία Αρχαιοτήτων Λέσβου",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96499_proslipseis-stin-eforeia-arhaiotiton-lesboy-oi-eidikotites",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "12 Δεκ 2026 05:45 Λεωφορεία: Προσλήψεις οδηγών στην ΟΣΥ - Πότε λήγουν οι αιτήσεις Ποιες είναι οι προϋποθέσεις συμμετοχής στην προκήρυξη η εταιρεία Οδικές Συγκοινωνίες Μον. ΑΕ",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96345_leoforeia-proslipseis-odigon-stin-osy-pote-ligoyn-oi-aitiseis",
+   "title": "13 Δεκ 2026 15:33 Πυροσβεστική: 44 προσλήψεις – Όλα τα δικαιολογητικά που απαιτούνται Ποιες ειδικότητες για την προκήρυξη των 44 προσλήψεων στο Πυροσβεστικό Σώμα",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96497_pyrosbestiki-44-proslipseis-ola-ta-dikaiologitika-poy-apaitoyntai",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "13 Δεκ 2026 04:30 ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στη ΔΥΠΑ - Η κατανομή Μόνιμες θέσεις στη Δημόσια Υπηρεσία Απασχόλησης περιέχει η 8Κ/2026 του ΑΣΕΠ",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96380_asep-8k/2026-monimes-proslipseis-sti-dypa-i-katanomi",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]
