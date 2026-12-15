@@ -1,8 +1,62 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-14T04:31+00:00",
+ "enimerosi": "2026-12-15T10:57+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "c5e5847a-d403-4698-b821-77ae04ae2fa6",
+   "title": "PR & Communications Specialist (Village Roadshow Greece)",
+   "company": "Antenna Group",
+   "location": "Municipality of Pallini, Attica",
+   "posted": "2026-12-14",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/qrmrpF8uEyYMyGSutKbjUW/pr-%26-communications-specialist-(village-roadshow-greece)-in-municipality-of-pallini-at-antenna-group",
+   "apply": [
+    "https://jobs.workable.com/view/qrmrpF8uEyYMyGSutKbjUW/pr-%26-communications-specialist-(village-roadshow-greece)-in-municipality-of-pallini-at-antenna-group/apply"
+   ],
+   "first_seen": "2026-12-15",
+   "detail_file": "data/details/workable/c5e5847a-d403-4698-b821-77ae04ae2fa6.md",
+   "text_chars": 4524
+  },
+  {
+   "source": "workable",
+   "id": "1107b878-509f-47dd-a8d3-f79f9d175d60",
+   "title": "Senior Partnerships Manager",
+   "company": "Profile Software",
+   "location": "Nea Smyrni, Nea Smyrni",
+   "posted": "2026-12-14",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/36Ym4HXKDoXZXeF8jFh7ou/senior-partnerships-manager-in-nea-smyrni-at-profile-software",
+   "apply": [
+    "https://jobs.workable.com/view/36Ym4HXKDoXZXeF8jFh7ou/senior-partnerships-manager-in-nea-smyrni-at-profile-software/apply"
+   ],
+   "first_seen": "2026-12-15",
+   "detail_file": "data/details/workable/1107b878-509f-47dd-a8d3-f79f9d175d60.md",
+   "text_chars": 7000
+  },
+  {
+   "source": "proson",
+   "id": "96544",
+   "title": "14 Δεκ 2026 16:17 Φεστιβάλ Κινηματογράφου Θεσσαλονίκης: 130 προσλήψεις και χωρίς πτυχίο - Οι ειδικότητες Οι θέσεις εργασίας αφορούν απόφοιτους Πανεπιστημιακής, Τεχνολογικής και Δευτεροβάθμιας Εκπαίδευσης...",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96544_festibal-kinimatografoy-thessalonikis-130-proslipseis-kai-horis-ptyhio-oi",
+   "first_seen": "2026-12-15",
+   "detail_file": "data/details/proson/96544.md",
+   "text_chars": 5305
+  },
+  {
+   "source": "alfavita",
+   "id": "572049",
+   "title": "15.12.2026 - 10:18 Φεστιβάλ Κινηματογράφου Θεσσαλονίκης: Μέχρι πότε οι αιτήσεις για 130 νέες προσλήψεις Θέσεις εργασίας για απόφοιτους ΑΕΙ, ΤΕΙ και λυκείου στο 29ο Διεθνές Φεστιβάλ Ντοκιμαντέρ...",
+   "url": "https://www.alfavita.gr/ergasia/572049_festibal-kinimatografoy-thessalonikis-mehri-pote-oi-aitiseis-gia-130-nees",
+   "apply": [
+    "mailto:"
+   ],
+   "first_seen": "2026-12-15",
+   "detail_file": "data/details/alfavita/572049.md",
+   "text_chars": 6249
+  },
   {
    "source": "workable",
    "id": "fd1e85da-9c65-431c-a1d6-6543446e0907",
@@ -19,26 +73,6 @@
    "first_seen": "2026-12-13",
    "detail_file": "data/details/workable/fd1e85da-9c65-431c-a1d6-6543446e0907.md",
    "text_chars": 2093
-  },
-  {
-   "source": "workable",
-   "id": "069ece00-9e8c-462b-99d8-5d7512585251",
-   "title": "Communications & Content Manager",
-   "company": "Mitsis Group",
-   "location": "Galatsi, Attica",
-   "posted": "2026-12-11",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/1Pq6n3mwgwjSFXswcFkb5Z/communications-%26-content-manager-in-galatsi-at-mitsis-group",
-   "apply": [
-    "https://jobs.workable.com/view/1Pq6n3mwgwjSFXswcFkb5Z/communications-%26-content-manager-in-galatsi-at-mitsis-group/apply"
-   ],
-   "emails": [
-    "career@mitsis.com"
-   ],
-   "first_seen": "2026-12-12",
-   "detail_file": "data/details/workable/069ece00-9e8c-462b-99d8-5d7512585251.md",
-   "text_chars": 4335
   }
  ]
 }
