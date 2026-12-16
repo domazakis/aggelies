@@ -1,8 +1,64 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-16T06:43+00:00",
+ "enimerosi": "2026-12-16T21:53+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "9e560478-8cc1-461a-a7e2-5d6b2c2ec3e4",
+   "title": "Marketing Coordinator",
+   "company": "Aambience Services",
+   "location": "Tavros, Attica",
+   "posted": "2026-12-16",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/ky1WNtC4XKAXHXH7RdVYCU/marketing-coordinator-in-tavros-at-aambience-services",
+   "apply": [
+    "https://jobs.workable.com/view/ky1WNtC4XKAXHXH7RdVYCU/marketing-coordinator-in-tavros-at-aambience-services/apply"
+   ],
+   "first_seen": "2026-12-17",
+   "detail_file": "data/details/workable/9e560478-8cc1-461a-a7e2-5d6b2c2ec3e4.md",
+   "text_chars": 4361
+  },
+  {
+   "source": "onassis",
+   "id": "g3w2d",
+   "title": "Studio Operations Assistant",
+   "company": "Ίδρυμα Ωνάση (Onassis Group)",
+   "url": "https://apply.smartcv.co/onassis-group/job/g3w2d",
+   "apply": [
+    "https://apply.smartcv.co/onassis-group/",
+    "https://apply.smartcv.co/onassis-group/job/g3w2d",
+    "https://apply.smartcv.co/onassis-group/apply/g3w2d",
+    "https://smartcv.co",
+    "https://app.smartcv.co/terms/privacy"
+   ],
+   "first_seen": "2026-12-17",
+   "detail_file": "data/details/onassis/g3w2d.md",
+   "text_chars": 3854
+  },
+  {
+   "source": "jobfind",
+   "id": "e6f9adc6-a724-4707-8429-5b1d5ef163c8",
+   "title": "Marketing & Operations Assistant",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΜΟΣΧΑΤΟ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e6f9adc6-a724-4707-8429-5b1d5ef163c8/",
+   "first_seen": "2026-12-17",
+   "detail_file": "data/details/jobfind/e6f9adc6-a724-4707-8429-5b1d5ef163c8.md",
+   "text_chars": 1705
+  },
+  {
+   "source": "alfavita",
+   "id": "572203",
+   "title": "16.12.2026 - 08:48 Υπουργείο Τουρισμού: 64 προσλήψεις ωρομίσθιων εκπαιδευτικών στα Τμήματα Μετεκπαίδευσης Ζητείται εκπαιδευτικό προσωπικό για τα Τμήματα Μετεκπαίδευσης σε Αθήνα, Θεσσαλονίκη, Ρόδο, Κέρκυρα,...",
+   "url": "https://www.alfavita.gr/ergasia/572203_ypoyrgeio-toyrismoy-64-proslipseis-oromisthion-ekpaideytikon-sta-tmimata",
+   "apply": [
+    "mailto:"
+   ],
+   "first_seen": "2026-12-17",
+   "detail_file": "data/details/alfavita/572203.md",
+   "text_chars": 5727
+  },
   {
    "source": "workable",
    "id": "45197bf2-05cc-4c36-8889-364b9ed4bbd2",
