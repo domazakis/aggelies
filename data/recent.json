@@ -1,8 +1,77 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-15T10:57+00:00",
+ "enimerosi": "2026-12-16T06:43+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "workable",
+   "id": "45197bf2-05cc-4c36-8889-364b9ed4bbd2",
+   "title": "Coordinator, Real Estate Marketing, Costa Navarino (2027)",
+   "company": "Costa Navarino",
+   "location": "Athens, Attica",
+   "posted": "2026-12-15",
+   "employment": "Full-time",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/9wU2toDiRvjrYU9ezJpLm3/coordinator%2C-real-estate-marketing%2C-costa-navarino-(2027)-in-athens-at-costa-navarino",
+   "apply": [
+    "https://jobs.workable.com/view/9wU2toDiRvjrYU9ezJpLm3/coordinator%2C-real-estate-marketing%2C-costa-navarino-(2027)-in-athens-at-costa-navarino/apply"
+   ],
+   "first_seen": "2026-12-16",
+   "detail_file": "data/details/workable/45197bf2-05cc-4c36-8889-364b9ed4bbd2.md",
+   "text_chars": 3721
+  },
+  {
+   "source": "workable",
+   "id": "f3cbc457-a334-4886-99af-4c102548b4b7",
+   "title": "E - commerce & amp ; Social Media Manager – Romanian Speaking",
+   "company": "JUMBO",
+   "location": "Moschato, South Athens",
+   "posted": "2026-12-15",
+   "workplace": "on_site",
+   "url": "https://jobs.workable.com/view/w766WTNedrF2vkgXE2DCPH/e---commerce-%26-amp-%3B-social-media-manager-%E2%80%93-romanian-speaking-in-moschato-at-jumbo",
+   "apply": [
+    "https://jobs.workable.com/view/w766WTNedrF2vkgXE2DCPH/e---commerce-%26-amp-%3B-social-media-manager-%E2%80%93-romanian-speaking-in-moschato-at-jumbo/apply"
+   ],
+   "first_seen": "2026-12-16",
+   "detail_file": "data/details/workable/f3cbc457-a334-4886-99af-4c102548b4b7.md",
+   "text_chars": 2960
+  },
+  {
+   "source": "proson",
+   "id": "96613",
+   "title": "Υπουργείο Τουρισμού: 64 προσλήψεις εκπαιδευτικών στα Τμήματα Μετεκπαίδευσης",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96613_ypoyrgeio-toyrismoy-64-proslipseis-ekpaideytikon-sta-tmimata",
+   "first_seen": "2026-12-16",
+   "detail_file": "data/details/proson/96613.md",
+   "text_chars": 6605
+  },
+  {
+   "source": "onassis",
+   "id": "g3wyd",
+   "title": "Senior Graphic Designer",
+   "company": "Ίδρυμα Ωνάση (Onassis Group)",
+   "url": "https://apply.smartcv.co/onassis-group/job/g3wyd",
+   "apply": [
+    "https://apply.smartcv.co/onassis-group/",
+    "https://apply.smartcv.co/onassis-group/job/g3wyd",
+    "https://apply.smartcv.co/onassis-group/apply/g3wyd",
+    "https://smartcv.co",
+    "https://app.smartcv.co/terms/privacy"
+   ],
+   "first_seen": "2026-12-16",
+   "detail_file": "data/details/onassis/g3wyd.md",
+   "text_chars": 4172
+  },
+  {
+   "source": "jobfind",
+   "id": "069c9055-8c8f-4f3f-ab89-ca46de70090b",
+   "title": "Account Coordinator | Hotel Operation - Πειραιάς",
+   "location": "Πειραιάς - ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΚΕΝΤΡΟ ΠΕΙΡΑΙΑ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/069c9055-8c8f-4f3f-ab89-ca46de70090b/",
+   "first_seen": "2026-12-16",
+   "detail_file": "data/details/jobfind/069c9055-8c8f-4f3f-ab89-ca46de70090b.md",
+   "text_chars": 4097
+  },
   {
    "source": "workable",
    "id": "c5e5847a-d403-4698-b821-77ae04ae2fa6",
@@ -56,23 +125,6 @@
    "first_seen": "2026-12-15",
    "detail_file": "data/details/alfavita/572049.md",
    "text_chars": 6249
-  },
-  {
-   "source": "workable",
-   "id": "fd1e85da-9c65-431c-a1d6-6543446e0907",
-   "title": "Marketing Assistant",
-   "company": "JUST ONE | Recruitment & Executive Search agency",
-   "location": "Athens, Attica",
-   "posted": "2026-12-12",
-   "employment": "Full-time",
-   "workplace": "remote",
-   "url": "https://jobs.workable.com/view/xfRZPg65SQwNdsa2TK8rLB/remote-marketing-assistant-in-athens-at-just-one-%7C-recruitment-%26-executive-search-agency",
-   "apply": [
-    "https://jobs.workable.com/view/xfRZPg65SQwNdsa2TK8rLB/remote-marketing-assistant-in-athens-at-just-one-%7C-recruitment-%26-executive-search-agency/apply"
-   ],
-   "first_seen": "2026-12-13",
-   "detail_file": "data/details/workable/fd1e85da-9c65-431c-a1d6-6543446e0907.md",
-   "text_chars": 2093
   }
  ]
 }
