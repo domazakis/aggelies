@@ -1,6 +1,6 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-16T21:53+00:00",
+ "enimerosi": "2026-12-17T18:33+00:00",
  "proti_ektelesi": false,
  "listings": [
   {
@@ -19,6 +19,41 @@
    "first_seen": "2026-12-17",
    "detail_file": "data/details/workable/9e560478-8cc1-461a-a7e2-5d6b2c2ec3e4.md",
    "text_chars": 4361
+  },
+  {
+   "source": "workable",
+   "id": "99269d85-a490-428e-9c3e-b5b781086d9d",
+   "title": "Customer & Platform Communications Executive",
+   "company": "Stoiximan",
+   "location": "Athens, Attica",
+   "posted": "2026-12-17",
+   "employment": "Full-time",
+   "workplace": "hybrid",
+   "url": "https://jobs.workable.com/view/jUT2gSRL2wb2P2vgFq15Qe/hybrid-customer-%26-platform-communications-executive-in-athens-at-stoiximan",
+   "apply": [
+    "https://jobs.workable.com/view/jUT2gSRL2wb2P2vgFq15Qe/hybrid-customer-%26-platform-communications-executive-in-athens-at-stoiximan/apply"
+   ],
+   "first_seen": "2026-12-17",
+   "detail_file": "data/details/workable/99269d85-a490-428e-9c3e-b5b781086d9d.md",
+   "text_chars": 4677
+  },
+  {
+   "source": "proson",
+   "id": "96725",
+   "title": "17 Δεκ 2026 16:00 Νέα προκήρυξη: 100 προσλήψεις απόφοιτων λυκείου στον ΟΔΑΠ Προσλήψεις απόφοιτων λυκείου στον ΟΔΑΠ σε 18 περιοχές της Ελλάδας",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96725_nea-prokiryxi-100-proslipseis-apofoiton-lykeioy-ston-odap",
+   "first_seen": "2026-12-17",
+   "detail_file": "data/details/proson/96725.md",
+   "text_chars": 4558
+  },
+  {
+   "source": "proson",
+   "id": "96684",
+   "title": "17 Δεκ 2026 08:37 Υπουργείο Τουρισμού: 64 προσλήψεις εκπαιδευτικών - Άνοιξαν οι αιτήσεις Η κατανομή των θέσεων και πού θα υποβάλετε αίτηση",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96684_ypoyrgeio-toyrismoy-64-proslipseis-ekpaideytikon-anoixan-oi-aitiseis",
+   "first_seen": "2026-12-17",
+   "detail_file": "data/details/proson/96684.md",
+   "text_chars": 6111
   },
   {
    "source": "onassis",
@@ -58,6 +93,18 @@
    "first_seen": "2026-12-17",
    "detail_file": "data/details/alfavita/572203.md",
    "text_chars": 5727
+  },
+  {
+   "source": "alfavita",
+   "id": "572496",
+   "title": "17.12.2026 - 16:25 ΑΣΕΠ: 100 νέες προσλήψεις στον ΟΔΑΠ για αποφοίτους Λυκείου – Πότε οι αιτήσεις Ανοίγουν οι αιτήσεις για νέες θέσεις εργασίας σε μουσεία και αρχαιολογικούς χώρους σε όλη την Ελλάδα",
+   "url": "https://www.alfavita.gr/ergasia/572496_asep-100-nees-proslipseis-ston-odap-gia-apofoitoys-lykeioy-pote-oi-aitiseis",
+   "apply": [
+    "mailto:"
+   ],
+   "first_seen": "2026-12-17",
+   "detail_file": "data/details/alfavita/572496.md",
+   "text_chars": 6367
   },
   {
    "source": "workable",

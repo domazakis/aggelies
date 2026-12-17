@@ -2,159 +2,93 @@
  "imerominia": "2026-12-17",
  "excluded": [
   {
-   "source": "workable",
-   "title": "BPMN Consultant",
-   "url": "https://jobs.workable.com/view/xAjik1tAjTJXve7odg679q/hybrid-bpmn-consultant-in-athens-at-qualco-group",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "workable",
-   "title": "Cyber Security Product Manager",
-   "url": "https://jobs.workable.com/view/n3YRuq2oThAmRdbSd2gnLx/cyber-security-product-manager-in-piraeus-at-navarino",
-   "reason": "εκτός ρόλου"
-  },
-  {
-   "source": "workable",
-   "title": "Διδακτικό Προσωπικό | Σχολή Διοίκησης & Οικονομικών | Campus Πειραιά",
-   "url": "https://jobs.workable.com/view/p4op3VYi8zGHQ85kMwpzmT/%CE%B4%CE%B9%CE%B4%CE%B1%CE%BA%CF%84%CE%B9%CE%BA%CF%8C-%CF%80%CF%81%CE%BF%CF%83%CF%89%CF%80%CE%B9%CE%BA%CF%8C-%7C-%CF%83%CF%87%CE%BF%CE%BB%CE%AE-%CE%B4%CE%B9%CE%BF%CE%AF%CE%BA%CE%B7%CF%83%CE%B7%CF%82-%26-%CE%BF%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CF%8E%CE%BD-%7C-campus-%CF%80%CE%B5%CE%B9%CF%81%CE%B1%CE%B9%CE%AC-in-pireas-at-%CE%BC%CE%B7%CF%84%CF%81%CE%BF%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CF%8C-%CE%BA%CE%BF%CE%BB%CE%BB%CE%AD%CE%B3%CE%B9%CE%BF",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "workable",
-   "title": "Microsoft Dynamics 365 CRM Specialist",
-   "url": "https://jobs.workable.com/view/uTXd97xxp8AmgFavZr9oeW/hybrid-microsoft-dynamics-365-crm-specialist-in-athens-at-up-hellas",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "workable",
-   "title": "German-Speaking Sales Specialist - Athens Greece - Relocation Package",
-   "url": "https://jobs.workable.com/view/7FTb7v1ZWZXod9ZGCDpPre/german-speaking-sales-specialist---athens-greece---relocation-package-in-athens-at-vaes-consultancy",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
    "source": "jobfind",
-   "title": "Πωλητής / Πωλήτρια καρτοκινητής Vodafone",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/f92b30a3-f7ac-4262-9f31-d8b30df4b1e5/",
-   "reason": "πωλήσεις/λιανική"
+   "title": "2 νέες θέσεις στο τμήμα Sales & Marketing | Άμεση συνεργασία",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/428a8ef9-a1bc-4c33-b9db-2bf9c1edba70/",
+   "reason": "τίτλος εκτός ρόλων"
   },
   {
    "source": "jobfind",
    "title": "Promoters σε Καταστήματα στην Αθήνα, Εργασία κοντά στο σπίτι σου",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e01d33b5-f8de-4434-a1aa-6a57a357897a/",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a9b4de8f-d1ff-4f32-bdb9-fb99cc1f7ce0/",
    "reason": "πωλήσεις/promoter"
   },
   {
    "source": "jobfind",
-   "title": "Senior Property Manager – Owner Relations & Portfolio Management",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/8f6f62cc-2c3a-4eea-b9cb-3240c11aee7f/",
+   "title": "Areal Manager | Δίκτυο Φαρμακείων & Καταστημάτων Καλλυντικών",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e9ec6a3d-1de4-4ad6-9e72-766f826cc4a2/",
    "reason": "τίτλος εκτός ρόλων"
   },
   {
    "source": "jobfind",
-   "title": "Housekeeping Manager / Account Supervisor",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/dd246dae-61b3-4a63-a7ee-3643a2bbf1a7/",
+   "title": "Night Shift E-Concierge Agent | One&Only Aesthesis, Athens",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/20d3553d-1861-45e2-8a5d-a42cbd157918/",
+   "reason": "τηλεφωνικό κέντρο"
+  },
+  {
+   "source": "jobfind",
+   "title": "Spa Therapist / Nail Technician - 91 Athens Riviera",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/16543dab-de5b-4d76-b3fb-329bb51dcf0d/",
    "reason": "τίτλος εκτός ρόλων"
   },
   {
    "source": "jobfind",
-   "title": "Hotel Revenue & Sales Executive",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/0ab94569-e008-4666-b099-f87036f46152/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Υπάλληλος εταιρείας αεροπορικών μεταφορών",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c29af438-4b1c-45d3-9ddc-4b8fa745a2ad/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Spa Manager | Spa Therapist | Ξενοδοχεία 5★ – Αθήνα & Κρήτη",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c8f15319-91f7-41d9-8354-75f45f5b6a8f/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Υπάλληλος Γραφείου Κίνησης",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/9416b25b-417c-43a1-bbce-5580a7203a04/",
+   "title": "Travel Consultant",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/d92cb531-c420-43bd-8763-4ff22d84cc75/",
    "reason": "τίτλος εκτός ρόλων"
   },
   {
    "source": "alfavita",
-   "title": "16.12.2026 - 14:17 Γραπτός διαγωνισμός ΕΣΔι: Δεύτερη ευκαιρία για 57 υποψήφιους δικαστικούς γραμματείς Δεύτερη πρόσκληση εγγραφής για τους επιτυχόντες του 6ου εισαγωγικού διαγωνισμού δικαστικών...",
-   "url": "https://www.alfavita.gr/ergasia/572308_graptos-diagonismos-esdi-deyteri-eykairia-gia-57-ypopsifioys-dikastikoys-grammateis",
+   "title": "17.12.2026 - 14:58 Νέα προκήρυξη ΕΘΑΑΕ: Τρεις θέσεις στην Επιτροπή Ελέγχου Ποιοι μπορούν να δηλώσουν συμμετοχή - Πότε ανοίγουν οι αιτήσεις",
+   "url": "https://www.alfavita.gr/ergasia/572478_nea-prokiryxi-ethaae-treis-theseis-stin-epitropi-eleghoy",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "16.12.2026 - 13:08 Προσλήψεις στις εκλογές: Γιατί δεν «παγώνουν» οι διαγωνισμοί του ΑΣΕΠ Νέο τοπίο φέρνει ο ν. 5331/2026 για τις προσλήψεις στο Δημόσιο ενόψει των εκλογών του 2027",
-   "url": "https://www.alfavita.gr/ergasia/572286_proslipseis-stis-ekloges-giati-den-pagonoyn-oi-diagonismoi-toy-asep",
+   "title": "17.12.2026 - 14:46 Δώρο Χριστουγέννων ΔΥΠΑ: Ποιοι θα λάβουν έως 565 ευρώ και πότε ξεκινούν οι πληρωμές Πώς διαμορφώνονται τα ποσά ανάλογα με τους μήνες επιδότησης και ποιες παροχές προπληρώνονται πριν...",
+   "url": "https://www.alfavita.gr/ergasia/572475_doro-hristoygennon-dypa-poioi-tha-laboyn-eos-565-eyro-kai-pote-xekinoyn-oi-pliromes",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "16.12.2026 - 12:45 e-ΕΦΚΑ: 450 μόνιμες θέσεις στον pρογραμματισμό προσλήψεων 2027 Οι ειδικότητες που θα ζητηθούν το νέο έτος στον e-ΕΦΚΑ",
-   "url": "https://www.alfavita.gr/ergasia/572281_e-efka-450-monimes-theseis-ston-programmatismo-proslipseon-2027",
+   "title": "17.12.2026 - 12:44 ΑΣΕΠ 4Κ/2026: Ανακοινώθηκαν 64 διορισμοί νοσηλευτών Τα οριστικά αποτελέσματα ΠΕ της προκήρυξης 4Κ/2026 του ΑΣΕΠ",
+   "url": "https://www.alfavita.gr/ergasia/572451_asep-4k/2026-anakoinothikan-64-diorismoi-nosileyton",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "16.12.2026 - 11:42 Υγειονομικοί: Ποιες νέες ειδικότητες εντάσσονται στα βαρέα και ανθυγιεινά επαγγέλματα Οι διευκρινίσεις του ΕΦΚΑ στην ΠΟΕΔΗΝ για την ένταξη νέων ειδικοτήτων στα Βαρέα και Ανθυγιεινά...",
-   "url": "https://www.alfavita.gr/ergasia/572258_ygeionomikoi-poies-nees-eidikotites-entassontai-sta-barea-kai-anthygieina",
+   "title": "17.12.2026 - 10:47 ΑΣΕΠ: Πάνω από 287.000 αιτήσεις για 9.244 μόνιμες θέσεις - Τα στοιχεία για τους εκπαιδευτικούς Ο πρόεδρος του ΑΣΕΠ, Θάνος Παπαϊωάννου, παρουσιάζει τα στοιχεία για τις προκηρύξεις, τους γραπτούς...",
+   "url": "https://www.alfavita.gr/ergasia/572422_asep-pano-apo-287000-aitiseis-gia-9244-monimes-theseis-ta-stoiheia-gia-toys",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "16.12.2026 - 11:07 Σύνταξη στα 69; Η ρύθμιση που ανοίγει την «κερκόπορτα» για αλλαγές στο Δημόσιο Ποιοι θα μπορούν να παραμείνουν στις θέσεις τους έως τα 69 και γιατί η διάταξη του υπουργείου...",
-   "url": "https://www.alfavita.gr/ergasia/572245_syntaxi-sta-69-i-rythmisi-poy-anoigei-tin-kerkoporta-gia-allages-sto-dimosio",
+   "title": "17.12.2026 - 10:28 Πανεπιστήμια: Μόνιμες προσλήψεις ΑμεΑ μέσω ΑΣΕΠ 8Κ/2026 Οι αιτήσεις συμμετοχής ανοίγουν την Τετάρτη, 30 Δεκεμβρίου 2026",
+   "url": "https://www.alfavita.gr/ergasia/572419_panepistimia-monimes-proslipseis-amea-meso-asep-8k/2026",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "16.12.2026 - 09:40 ΣτΕ: Δικαιώθηκαν oι πυροσβέστες για το επίδομα επικίνδυνης εργασίας – Αναδρομικά έως 3.000 ευρώ Η προσφυγή των οκτώ πυροσβεστών από την Ξάνθη",
-   "url": "https://www.alfavita.gr/ergasia/572224_ste-dikaiothikan-oi-pyrosbestes-gia-epidoma-epikindynis-ergasias-anadromika-eos-3000",
+   "title": "17.12.2026 - 10:01 Συντάξεις: Τέλος στα σενάρια για αύξηση των ορίων ηλικίας Τι ανακοίνωσε η Κεραμέως για τις αυξήσεις του 2027",
+   "url": "https://www.alfavita.gr/ergasia/572412_syntaxeis-telos-sta-senaria-gia-ayxisi-ton-orion-ilikias",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "16 Δεκ 2026 20:08 Πάτρα: 14 προσλήψεις σε παιδικούς σταθμούς - Μέχρι πότε οι αιτήσεις Ποιες είναι οι ειδικότητες για τις προσλήψεις στο ΝΠΔΔ «Κοινωνικός Οργανισμός Δήμου Πατρέων»",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96674_patra-14-proslipseis-se-paidikoys-stathmoys-mehri-pote-oi-aitiseis",
+   "title": "17 Δεκ 2026 15:43 ΕΘΑΕΕ: Προσλήψεις για τρία χρόνια στην Επιτροπή Ελέγχου Τα απαιτούμενα προσόντα, τα κωλύματα και η προθεσμία υποβολής των αιτήσεων",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96724_ethaee-proslipseis-gia-tria-hronia-stin-epitropi-eleghoy",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "16 Δεκ 2026 17:09 ΑΣΕΠ - Κρήτη: Προσλήψεις παιδαγωγών στον Δήμο Πλατανιά Πού κάνετε αίτηση",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96661_asep-kriti-proslipseis-paidagogon-ston-dimo-platania",
+   "title": "17 Δεκ 2026 10:19 Αττική: 13 προσλήψεις στον Δήμο Νίκαιας - Αγίου Ιωάννη Ρέντη Αναλυτικά οι ειδικότητες",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96693_attiki-13-proslipseis-ston-dimo-nikaias-agioy-ioanni-renti",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "16 Δεκ 2026 15:35 Δήμος Σπάτων – Αρτέμιδος: Τέλος χρόνου για 33 θέσεις στο Δημοτικό Ωδείο Λήγουν οι αιτήσεις στην προκήρυξη που δημοσίευσε ο Δήμος Σπάτων – Αρτέμιδος",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96653_dimos-spaton-artemidos-telos-hronoy-gia-33-theseis-sto-dimotiko-odeio",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "16 Δεκ 2026 15:20 Δήμος Πατρέων: Βγήκαν οι ημερομηνίες για 24 προσλήψεις Ποια είναι η προθεσμία υποβολής των αιτήσεων συμμετοχής",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96651_dimos-patreon-bgikan-oi-imerominies-gia-24-proslipseis",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "16 Δεκ 2026 13:59 ΑΣΕΠ - Δήμος Ιωαννιτών: Προσλήψεις για απόφοιτους λυκείου Οι ζητούμενες ειδικότητες",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96646_asep-dimos-ioanniton-proslipseis-gia-apofoitoys-lykeioy",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "16 Δεκ 2026 12:27 Κρήτη: Προσλήψεις με απολυτήριο γυμνασίου στον Δήμο Ηρακλείου - Μέχρι πότε οι αιτήσεις Θα προσληφθούν υποψήφιοι κατηγορίας Υποχρεωτικής Εκπαίδευσης (ΥΕ), δηλαδή απόφοιτοι γυμνασίου",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96639_kriti-proslipseis-me-apolytirio-gymnasioy-ston-dimo-irakleioy-mehri-pote",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "16 Δεκ 2026 10:11 Προσλήψεις σε Δήμους: Θέσεις εργασίας στα ΚΔΑΠ Καλαμάτας Προσλήψεις στα Κέντρα Δημιουργικής Απασχόλησης Παιδιών του Δήμου Καλαμάτας",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96623_proslipseis-se-dimoys-theseis-ergasias-sta-kdap-kalamatas",
+   "title": "17 Δεκ 2026 05:00 Κρήτη: 43 προσλήψεις σε φορείς της Τοπικής Αυτοδιοίκησης Ποιους κλάδους αφορούν οι προσλήψεις στην Κρήτη",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96659_kriti-43-proslipseis-se-foreis-tis-topikis-aytodioikisis",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]
