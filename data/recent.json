@@ -1,93 +1,46 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-20T17:54+00:00",
+ "enimerosi": "2026-12-21T21:47+00:00",
  "proti_ektelesi": false,
  "listings": [
   {
-   "source": "proson",
-   "id": "96786",
-   "title": "Υπουργείο Πολιτισμού: Σε εξέλιξη 137 προσλήψεις και με απολυτήριο λυκείου",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96786_ypoyrgeio-politismoy-se-exelixi-137-proslipseis-kai-me-apolytirio-lykeioy",
-   "first_seen": "2026-12-19",
-   "detail_file": "data/details/proson/96786.md",
-   "text_chars": 7000
-  },
-  {
    "source": "workable",
-   "id": "e3f95ae8-ca03-4ed9-8a9d-74570835bafb",
-   "title": "Digital Communications Coordinator",
-   "company": "ActionAid Hellas",
-   "location": "Cholargos, Attica",
-   "posted": "2026-12-18",
-   "employment": "Full-time",
-   "workplace": "hybrid",
-   "url": "https://jobs.workable.com/view/u9LEfZJkhr9hefy9sQs378/hybrid-digital-communications-coordinator-in-cholargos-at-actionaid-hellas",
-   "apply": [
-    "https://jobs.workable.com/view/u9LEfZJkhr9hefy9sQs378/hybrid-digital-communications-coordinator-in-cholargos-at-actionaid-hellas/apply"
-   ],
-   "first_seen": "2026-12-18",
-   "detail_file": "data/details/workable/e3f95ae8-ca03-4ed9-8a9d-74570835bafb.md",
-   "text_chars": 4377
-  },
-  {
-   "source": "workable",
-   "id": "c88d8622-e41b-4b9d-a99b-4af4517bcfd6",
-   "title": "Marketing Manager",
-   "company": "Ellaktor",
-   "location": "Athens, Attica",
-   "posted": "2026-12-18",
+   "id": "23c1b206-1c7a-45c8-83af-f7263ab8929c",
+   "title": "Event Manager",
+   "company": "Viva.com",
+   "location": "Marousi, Attica",
+   "posted": "2026-12-21",
    "employment": "Full-time",
    "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/qLnRK79fwR17nmJVtEn76m/marketing-manager-in-athens-at-ellaktor",
+   "url": "https://jobs.workable.com/view/5q6kEsbo6czajMNhX8ZQjh/event-manager-in-marousi-at-viva.com",
    "apply": [
-    "https://jobs.workable.com/view/qLnRK79fwR17nmJVtEn76m/marketing-manager-in-athens-at-ellaktor/apply"
+    "https://jobs.workable.com/view/5q6kEsbo6czajMNhX8ZQjh/event-manager-in-marousi-at-viva.com/apply"
    ],
-   "first_seen": "2026-12-18",
-   "detail_file": "data/details/workable/c88d8622-e41b-4b9d-a99b-4af4517bcfd6.md",
-   "text_chars": 3237
-  },
-  {
-   "source": "workable",
-   "id": "9c4fcfcb-0405-482e-8bd9-ad54b402ad00",
-   "title": "Senior E-mail Marketing Campaign Associate",
-   "company": "PEOPLECERT",
-   "location": "Athens, Attica",
-   "posted": "2026-12-18",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/kiw5e7TRwkxkPhY5UwWebq/senior-e-mail-marketing-campaign-associate-in-athens-at-peoplecert",
-   "apply": [
-    "https://jobs.workable.com/view/kiw5e7TRwkxkPhY5UwWebq/senior-e-mail-marketing-campaign-associate-in-athens-at-peoplecert/apply"
-   ],
-   "first_seen": "2026-12-18",
-   "detail_file": "data/details/workable/9c4fcfcb-0405-482e-8bd9-ad54b402ad00.md",
-   "text_chars": 4739
-  },
-  {
-   "source": "workable",
-   "id": "ff87f885-6c5c-4626-98b7-ea85f0218d50",
-   "title": "Digital Content Specialist",
-   "company": "E.J. Papadopoulos S.A.",
-   "location": "Athina, Kentrikos Tomeas Athinon",
-   "posted": "2026-12-18",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/xy8UuJnhdYLCpHeSm63zqu/digital-content-specialist-in-athina-at-e.j.-papadopoulos-s.a.",
-   "apply": [
-    "https://jobs.workable.com/view/xy8UuJnhdYLCpHeSm63zqu/digital-content-specialist-in-athina-at-e.j.-papadopoulos-s.a./apply"
-   ],
-   "first_seen": "2026-12-18",
-   "detail_file": "data/details/workable/ff87f885-6c5c-4626-98b7-ea85f0218d50.md",
-   "text_chars": 3933
+   "first_seen": "2026-12-22",
+   "detail_file": "data/details/workable/23c1b206-1c7a-45c8-83af-f7263ab8929c.md",
+   "text_chars": 4383
   },
   {
    "source": "jobfind",
-   "id": "ca4a307d-2a06-428b-81cb-7c77cffedba8",
-   "title": "Υπεύθυνη Γραφείου Κίνησης / Digital Marketing Assistant",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΠΑΛΛΗΝΗ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/ca4a307d-2a06-428b-81cb-7c77cffedba8/",
-   "first_seen": "2026-12-18",
-   "detail_file": "data/details/jobfind/ca4a307d-2a06-428b-81cb-7c77cffedba8.md",
-   "text_chars": 5860
+   "id": "8687baa8-712f-4243-a3d3-36b33428da58",
+   "title": "Marketing and brand specialist",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΝΕΑ ΧΑΛΚΗΔΟΝΑ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/8687baa8-712f-4243-a3d3-36b33428da58/",
+   "first_seen": "2026-12-22",
+   "detail_file": "data/details/jobfind/8687baa8-712f-4243-a3d3-36b33428da58.md",
+   "text_chars": 2198
+  },
+  {
+   "source": "alfavita",
+   "id": "572860",
+   "title": "21.12.2026 - 10:56 Φεστιβάλ Κινηματογράφου Θεσσαλονίκης: 130 προσλήψεις - Κλείνουν αύριο οι αιτήσεις Οι ειδικότητες, τα προσόντα και η διαδικασία υποβολής αιτήσεων",
+   "url": "https://www.alfavita.gr/ergasia/572860_festibal-kinimatografoy-thessalonikis-130-proslipseis-kleinoyn-ayrio-oi-aitiseis",
+   "apply": [
+    "mailto:"
+   ],
+   "first_seen": "2026-12-22",
+   "detail_file": "data/details/alfavita/572860.md",
+   "text_chars": 7000
   }
  ]
 }
