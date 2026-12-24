@@ -1,8 +1,20 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-23T19:41+00:00",
+ "enimerosi": "2026-12-24T19:39+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "alfavita",
+   "id": "573319",
+   "title": "24.12.2026 - 11:41 ΟΔΑΠ: 100 προσλήψεις σε μουσεία και αρχαιολογικούς χώρους - Βγήκε η προκήρυξη Προσλήψεις σε εκδοτήρια και πωλητήρια μουσείων σε όλη τη χώρα",
+   "url": "https://www.alfavita.gr/ergasia/573319_odap-100-proslipseis-se-moyseia-kai-arhaiologikoys-horoys-bgike-i-prokiryxi",
+   "apply": [
+    "mailto:"
+   ],
+   "first_seen": "2026-12-24",
+   "detail_file": "data/details/alfavita/573319.md",
+   "text_chars": 3813
+  },
   {
    "source": "jobfind",
    "id": "17fd3325-22b6-4cb6-aab4-32471c1e99b9",
