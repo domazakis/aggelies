@@ -1,154 +1,22 @@
 {
- "imerominia": "2026-12-24",
+ "imerominia": "2026-12-25",
  "excluded": [
   {
-   "source": "workable",
-   "title": "Computer Vision & AI Engineer",
-   "url": "https://jobs.workable.com/view/xyby85qfUknQezAwsfTJyM/hybrid-computer-vision-%26-ai-engineer-in-athens-at-iknowhow-group",
-   "reason": "εκτός ρόλου"
-  },
-  {
-   "source": "workable",
-   "title": "Solution Architect (.NET)",
-   "url": "https://jobs.workable.com/view/8AjSmcYFNrxiznueXBi6bS/hybrid-solution-architect-(.net)-in-athens-at-qualco-group",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Field Promoters Part-Time",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/fb3b0f1e-346c-49e7-b69a-a5f7a8484daa/",
-   "reason": "πωλήσεις/promoter"
-  },
-  {
-   "source": "jobfind",
-   "title": "Εξωτερικός Σύμβουλος ISO27001:2022",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/458f17d5-fe12-4192-97c1-7ba9ec57789c/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Εξωτερικός Συνεργάτης Διαγωνισμών Δημοσίου - ΕΣΗΔΗΣ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/fa5d8978-3450-4cd6-9988-307eef0c9c8f/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Υπάλληλος Διοικητικής και Λογιστικής Υποστήριξης | Μερική Απασχόληση",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/7eee4c32-06ee-4e62-9db7-bc66b04b4056/",
-   "reason": "εκτός ρόλου"
-  },
-  {
-   "source": "jobfind",
-   "title": "Linen/Laundry Officer - Varkiza",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/80be9ce5-5761-4423-b587-c1bfc5edac93/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
-   "source": "jobfind",
-   "title": "Υπάλληλος Γενικών Καθηκόντων",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b1faa223-d07b-475b-80d5-a9bcb1b85ef0/",
-   "reason": "τίτλος εκτός ρόλων"
-  },
-  {
    "source": "alfavita",
-   "title": "24.12.2026 - 16:02 ΔΥΠΑ: Βγήκαν τα οριστικά αποτελέσματα για 1.000 θέσεις εργασίας – Δείτε τους πίνακες Οι πίνακες αφορούν ανέργους πτυχιούχους ηλικίας 25-54 ετών και έξι ΚΠΑ2 σε Άρτα, Ηγουμενίτσα,...",
-   "url": "https://www.alfavita.gr/ergasia/573376_dypa-bgikan-ta-oristika-apotelesmata-gia-1000-theseis-ergasias-deite-toys-pinakes",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "24.12.2026 - 13:26 ΑΣΕΠ: Δρομολογούνται οι προσλήψεις ΑμεΑ στο Δημόσιο για το 2027 - Νέα εγκύκλιος Έως τις 11 Ιανουαρίου ο καθορισμός των θέσεων για άτομα με αναπηρία τουλάχιστον 50% – Τι προβλέπει...",
-   "url": "https://www.alfavita.gr/ergasia/573347_asep-dromologoyntai-oi-proslipseis-amea-sto-dimosio-gia-2027-nea-egkyklios",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "24.12.2026 - 12:59 Δημόσιο: Από σήμερα οι αιτήσεις για τον Β' κύκλο κινητικότητας Εγκύκλιος του υπουργείου Εσωτερικών για τον Β' κύκλο κινητικότητας των δημοσίων υπαλλήλων",
-   "url": "https://www.alfavita.gr/ergasia/573341_dimosio-apo-simera-oi-aitiseis-gia-ton-b-kyklo-kinitikotitas",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "24.12.2026 - 10:03 ΑΣΕΠ 8Κ/2026: Τροποποιήθηκε η προκήρυξη για τις 1.111 προσλήψεις ΑμεΑ στο Δημόσιο Νέο ΦΕΚ με τρεις αλλαγές στην προκήρυξη 8Κ/2026 του ΑΣΕΠ - Τι διορθώνεται στο ποσοστό αναπηρίας,...",
-   "url": "https://www.alfavita.gr/ergasia/573295_asep-8k/2026-tropopoiithike-i-prokiryxi-gia-tis-1111-proslipseis-amea-sto-dimosio",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "24.12.2026 - 08:40 Επτά νέες θέσεις εργασίας στο ΕΛΙΔΕΚ - Αναλυτικά η προκήρυξη Προσλήψεις πτυχιούχων στο ΕΛΙΔΕΚ με εξάμηνη σύμβαση που έχει τη δυνατότητα ανανέωσης",
-   "url": "https://www.alfavita.gr/ergasia/573282_epta-nees-theseis-ergasias-sto-elidek-analytika-i-prokiryxi",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "24.12.2026 - 08:22 Χριστούγεννα και Πρωτοχρονιά: Πώς αμείβονται οι εργαζόμενοι στις αργίες Οι υποχρεωτικές αργίες, η προσαύξηση 75% στις αποδοχές και οι ενέργειες που μπορούν να κάνουν όσοι...",
-   "url": "https://www.alfavita.gr/ergasia/573278_hristoygenna-kai-protohronia-pos-ameibontai-oi-ergazomenoi-stis-argies",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "24.12.2026 - 05:00 ΑΣΕΠ: Δύο ερωτήσεις και απαντήσεις για την εντοπιότητα Τι προσφέρει το κριτήριο της εντοπιότητας και σε ποιες προκηρύξεις μπορεί να αξιοποιηθεί",
-   "url": "https://www.alfavita.gr/ergasia/573051_asep-dyo-erotiseis-kai-apantiseis-gia-tin-entopiotita",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "24.12.2026 - 05:00 e-ΕΦΚΑ: 50 μόνιμες προσλήψεις ΑμεΑ μέσω ΑΣΕΠ 8Κ/2026 Αναλυτικά οι ειδικότητες και η κατανομή των θέσεων στις υπηρεσίες του e-ΕΦΚΑ σε όλη τη χώρα",
-   "url": "https://www.alfavita.gr/ergasia/573222_e-efka-50-monimes-proslipseis-amea-meso-asep-8k/2026",
+   "title": "25.12.2026 - 04:30 Δημόσιο: Νέες άδειες για γονείς – Τι αλλάζει σε 9μηνο, μειωμένο ωράριο και διευκολύνσεις Σε ΦΕΚ οι νέες διευκολύνσεις για την ανατροφή τέκνων στο Δημόσιο και στα Ν.Π.Δ.Δ.",
+   "url": "https://www.alfavita.gr/ergasia/573409_dimosio-nees-adeies-gia-goneis-ti-allazei-se-9mino-meiomeno-orario-kai-dieykolynseis",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "24 Δεκ 2026 20:22 Αττική: Προσλήψεις στον Δήμο Νέας Φιλαδέλφειας - Χαλκηδόνας Ποιες είναι οι εδικότητες για τις προσλήψεις στον Δήμο Νέας Φιλαδέλφειας - Χαλκηδόνας",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/97039_attiki-proslipseis-ston-dimo-neas-filadelfeias-halkidonas",
+   "title": "25 Δεκ 2026 05:45 Δημόσιο: 75 προσλήψεις σε φορείς και χωρίς πτυχίο - Πού κάνετε αίτηση Οι θέσεις εργασίας απευθύνονται σε απόφοιτους ΑΕΙ, ΤΕΙ, λυκείου και γυμνασίου",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96947_dimosio-75-proslipseis-se-foreis-kai-horis-ptyhio-poy-kanete-aitisi",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "24 Δεκ 2026 15:51 Νέα προκήρυξη: Προσλήψεις αορίστου χρόνου στον ΑΔΜΗΕ Προσλήψεις με συμβάσεις εργασίας αορίστου χρόνου στον ΑΔΜΗΕ - Η κατανομή",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/97018_nea-prokiryxi-proslipseis-aoristoy-hronoy-ston-admie",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "24 Δεκ 2026 14:37 Θέσεις στην Περιφέρεια Ανατολικής Μακεδονίας και Θράκης - Λήγουν οι αιτήσεις Πού κάνετε αίτηση",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/97015_theseis-stin-perifereia-anatolikis-makedonias-kai-thrakis-ligoyn-oi",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "24 Δεκ 2026 13:40 Προσλήψεις στα ΚΔΑΠ του Δήμου Καλαμάτας - Η προθεσμία Προσλήψεις για τη στελέχωση των Κέντρων Δημιουργικής Απασχόλησης Παιδιών (ΚΔΑΠ) του Δήμου Καλαμάτας",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/97009_proslipseis-sta-kdap-toy-dimoy-kalamatas-i-prothesmia",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "24 Δεκ 2026 11:31 Δήμος Αρταίων: Νέες προσλήψεις και χωρίς πτυχίο - Πού κάνετε αίτηση Οι ζητούμενες ειδικότητες",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96995_dimos-artaion-nees-proslipseis-kai-horis-ptyhio-poy-kanete-aitisi",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "24 Δεκ 2026 10:34 Άνοιξαν 47 θέσεις εργασίας στο Υπουργείο Αγροτικής Ανάπτυξης Όλες οι ειδικότητες και η προθεσμία υποβολής των αιτήσεων",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96990_anoixan-47-theseis-ergasias-sto-ypoyrgeio-agrotikis-anaptyxis",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "24 Δεκ 2026 08:49 ΦοΔΣΑ: Ανακοινώθηκε η καταληκτική ημερομηνία για 17 προσλήψεις Οι ζητούμενες ειδικότητες και η προθεσμία υποβολής των αιτήσεων",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96984_fodsa-anakoinothike-i-kataliktiki-imerominia-gia-17-proslipseis",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "24 Δεκ 2026 05:00 Παιδικοί και βρεφονηπιακοί σταθμοί: «Άνοιξαν» νέες θέσεις εργασίας Οι προσλήψεις αφορούν στους Δήμους Ηρακλείου Αττικής, Νεστορίου, Ρεθύμνης και Πλατανιά",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96966_paidikoi-kai-brefonipiakoi-stathmoi-anoixan-nees-theseis-ergasias",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "24 Δεκ 2026 00:00 Εορτολόγιο: Σε ποιους να ευχηθείτε σήμερα, Πέμπτη 24 Δεκεμβρίου Ποια είναι τα σημαντικότερα γεγονότα της 24ης Δεκεμβρίου",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96971_eortologio-se-poioys-na-eyhitheite-simera-pempti-24-dekembrioy",
+   "title": "25 Δεκ 2026 04:30 ΑΣΕΠ: Διορισμός στο Λιμενικό Σώμα - Πότε ξεκινούν οι αιτήσεις Η κατανομή, οι προκαταρκτικές εξετάσεις και η προθεσμία υποβολής των αιτήσεων",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96935_asep-diorismos-sto-limeniko-soma-pote-xekinoyn-oi-aitiseis",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]

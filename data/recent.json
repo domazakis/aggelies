@@ -1,8 +1,20 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-24T19:39+00:00",
+ "enimerosi": "2026-12-25T19:25+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "alfavita",
+   "id": "573363",
+   "title": "25.12.2026 - 05:00 ΑΣΕΠ 8Κ/2026: 21 μόνιμες προσλήψεις στο υπουργείο Πολιτισμού Μόνιμες προσλήψεις ατόμων με αναπηρία σε υπηρεσίες του υπουργείου Πολιτισμού σε όλη τη χώρα -...",
+   "url": "https://www.alfavita.gr/ergasia/573363_asep-8k/2026-21-monimes-proslipseis-sto-ypoyrgeio-politismoy",
+   "apply": [
+    "mailto:"
+   ],
+   "first_seen": "2026-12-25",
+   "detail_file": "data/details/alfavita/573363.md",
+   "text_chars": 4742
+  },
   {
    "source": "alfavita",
    "id": "573319",
@@ -34,66 +46,6 @@
    "first_seen": "2026-12-23",
    "detail_file": "data/details/jobfind/3e8775f7-1477-412d-bf26-4780b6908b56.md",
    "text_chars": 3534
-  },
-  {
-   "source": "workable",
-   "id": "23c1b206-1c7a-45c8-83af-f7263ab8929c",
-   "title": "Event Manager",
-   "company": "Viva.com",
-   "location": "Marousi, Attica",
-   "posted": "2026-12-21",
-   "employment": "Full-time",
-   "workplace": "on_site",
-   "url": "https://jobs.workable.com/view/5q6kEsbo6czajMNhX8ZQjh/event-manager-in-marousi-at-viva.com",
-   "apply": [
-    "https://jobs.workable.com/view/5q6kEsbo6czajMNhX8ZQjh/event-manager-in-marousi-at-viva.com/apply"
-   ],
-   "first_seen": "2026-12-22",
-   "detail_file": "data/details/workable/23c1b206-1c7a-45c8-83af-f7263ab8929c.md",
-   "text_chars": 4383
-  },
-  {
-   "source": "proson",
-   "id": "96910",
-   "title": "22 Δεκ 2026 16:29 ΟΔΑΠ: 100 προσλήψεις με απολυτήριο λυκείου - Πότε ξεκινούν οι αιτήσεις Οι προσλήψεις θα γίνουν σε 18 περιοχές της Ελλάδας",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96910_odap-100-proslipseis-me-apolytirio-lykeioy-pote-xekinoyn-oi-aitiseis",
-   "first_seen": "2026-12-22",
-   "detail_file": "data/details/proson/96910.md",
-   "text_chars": 4853
-  },
-  {
-   "source": "jobfind",
-   "id": "8687baa8-712f-4243-a3d3-36b33428da58",
-   "title": "Marketing and brand specialist",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΝΕΑ ΧΑΛΚΗΔΟΝΑ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/8687baa8-712f-4243-a3d3-36b33428da58/",
-   "first_seen": "2026-12-22",
-   "detail_file": "data/details/jobfind/8687baa8-712f-4243-a3d3-36b33428da58.md",
-   "text_chars": 2198
-  },
-  {
-   "source": "alfavita",
-   "id": "572860",
-   "title": "21.12.2026 - 10:56 Φεστιβάλ Κινηματογράφου Θεσσαλονίκης: 130 προσλήψεις - Κλείνουν αύριο οι αιτήσεις Οι ειδικότητες, τα προσόντα και η διαδικασία υποβολής αιτήσεων",
-   "url": "https://www.alfavita.gr/ergasia/572860_festibal-kinimatografoy-thessalonikis-130-proslipseis-kleinoyn-ayrio-oi-aitiseis",
-   "apply": [
-    "mailto:"
-   ],
-   "first_seen": "2026-12-22",
-   "detail_file": "data/details/alfavita/572860.md",
-   "text_chars": 7000
-  },
-  {
-   "source": "alfavita",
-   "id": "573112",
-   "title": "22.12.2026 - 20:52 Pizza Fan: Καταγγελίες για απολύσεις στο τηλεφωνικό κέντρο – Κινητοποίηση εργαζομένων στις 28 Δεκεμβρίου Το Συνδικάτο Επισιτισμού Τουρισμού καλεί σε συγκέντρωση έξω από τα γραφεία της εταιρείας στο...",
-   "url": "https://www.alfavita.gr/ergasia/573112_pizza-fan-kataggelies-gia-apolyseis-sto-tilefoniko-kentro-kinitopoiisi-ergazomenon",
-   "apply": [
-    "mailto:"
-   ],
-   "first_seen": "2026-12-22",
-   "detail_file": "data/details/alfavita/573112.md",
-   "text_chars": 4602
   }
  ]
 }

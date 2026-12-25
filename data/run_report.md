@@ -1,15 +1,15 @@
-# Συλλογή 2026-12-24 (19:39 UTC)
+# Συλλογή 2026-12-25 (19:25 UTC)
 
 | Πηγή | Αιτήματα OK | Βρέθηκαν | Νέες | Κόπηκαν από τίτλο | Σφάλματα |
 |---|---|---|---|---|---|
 | kariera | 0/30 | 0 | 0 | 0 | 30 |
-| workable | 10/17 | 46 | 0 | 2 | 7 |
-| jobfind | 18/18 | 147 | 0 | 6 | 0 |
+| workable | 10/17 | 45 | 0 | 0 | 7 |
+| jobfind | 18/18 | 145 | 0 | 0 | 0 |
 | onassis | 1/1 | 3 | 0 | 0 | 0 |
-| alfavita | 2/2 | 30 | 1 | 8 | 0 |
-| proson | 1/1 | 22 | 0 | 9 | 0 |
+| alfavita | 2/2 | 30 | 1 | 1 | 0 |
+| proson | 1/1 | 22 | 0 | 2 | 0 |
 
-Στο recent.json: 8 αγγελίες (από τις οποίες 1 νέες σήμερα).
+Στο recent.json: 4 αγγελίες (από τις οποίες 1 νέες σήμερα).
 
 jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing, Stelexi_Epixeiriseon, Account_Manager_Project_Manager, Dieuthintes_Dioikitika_Stelexi, Dioikisi_Olikis_Poiotitas, Symvouloi_Epixeiriseon, Tourismos, Animateur_Personal_Trainer, Guest_Relations, Loipes_Eidikotites_Tourismou, Xenagoi, Polites_Touristikon_Katastimaton, Stelexi_Xenodoxeion
 
@@ -46,7 +46,7 @@ jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing,
 - HTTP 403: https://www.kariera.gr/en/jobs/strategy-or-planning-jobs?page=2
 
 ## Σφάλματα workable
-- HTTP 429: https://jobs.workable.com/api/v1/jobs?query=events&location=Athens&pageToken=eyJzZWFyY2hBdCI6IjIwMjYtMTItMjRUMTk6NTk6NTkuOTk5WiIsIm9mZnNldCI6WzEuMzg0NDYzOSwwLDE3OTA3NjUxNjU1MjgsIjU4NWMxZWU1LTc0MWItNDU2OC05MTgzLTY1YmMyMGM4MWQ3MiJdfQ%3D%3D
+- HTTP 429: https://jobs.workable.com/api/v1/jobs?query=events&location=Athens&pageToken=eyJzZWFyY2hBdCI6IjIwMjYtMTItMjVUMTk6NTk6NTkuOTk5WiIsIm9mZnNldCI6WzEuMzQzMjA0NiwwLDE3OTA3NjUxNjU1MjgsIjU4NWMxZWU1LTc0MWItNDU2OC05MTgzLTY1YmMyMGM4MWQ3MiJdfQ%3D%3D
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=%CE%B5%CE%BA%CE%B4%CE%B7%CE%BB%CF%8E%CF%83%CE%B5%CE%B9%CF%82&location=Athens
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=event+manager&location=Athens
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=project+manager&location=Athens
