@@ -1,6 +1,6 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-25T19:25+00:00",
+ "enimerosi": "2026-12-26T18:16+00:00",
  "proti_ektelesi": false,
  "listings": [
   {
@@ -26,26 +26,6 @@
    "first_seen": "2026-12-24",
    "detail_file": "data/details/alfavita/573319.md",
    "text_chars": 3813
-  },
-  {
-   "source": "jobfind",
-   "id": "17fd3325-22b6-4cb6-aab4-32471c1e99b9",
-   "title": "Client Services Director",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΑΜΠΕΛΟΚΗΠΟΙ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/17fd3325-22b6-4cb6-aab4-32471c1e99b9/",
-   "first_seen": "2026-12-23",
-   "detail_file": "data/details/jobfind/17fd3325-22b6-4cb6-aab4-32471c1e99b9.md",
-   "text_chars": 3762
-  },
-  {
-   "source": "jobfind",
-   "id": "3e8775f7-1477-412d-bf26-4780b6908b56",
-   "title": "Σύμβουλος Επιχειρήσεων & Ανάπτυξης Πελατολογίου",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΚΑΤΩ ΠΑΤΗΣΙΑ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/3e8775f7-1477-412d-bf26-4780b6908b56/",
-   "first_seen": "2026-12-23",
-   "detail_file": "data/details/jobfind/3e8775f7-1477-412d-bf26-4780b6908b56.md",
-   "text_chars": 3534
   }
  ]
 }
