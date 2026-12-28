@@ -1,16 +1,76 @@
 {
- "imerominia": "2026-12-27",
+ "imerominia": "2026-12-29",
  "excluded": [
   {
+   "source": "workable",
+   "title": "Cybersecurity Developer",
+   "url": "https://jobs.workable.com/view/pVjvcewm9spduc5pfe33Sj/hybrid-cybersecurity-developer-in-neo-psychiko-at-iknowhow-group",
+   "reason": "εκτός ρόλου"
+  },
+  {
+   "source": "jobfind",
+   "title": "Ξεκίνα τώρα για όσα θες να πετύχεις το 2027! – Marketing & Sales για M.K.O.",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/05fef660-9863-4f57-94e2-27bad05255fd/",
+   "reason": "τίτλος εκτός ρόλων"
+  },
+  {
    "source": "alfavita",
-   "title": "27.12.2026 - 15:06 ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στην ΕΛ.ΑΣ. - θέσεις και προθεσμίες Η πλήρης λίστα με τους 97 φορείς και οι προθεσμίες",
-   "url": "https://www.alfavita.gr/ergasia/573608_asep-8k/2026-monimes-proslipseis-stin-elas-theseis-kai-prothesmies",
+   "title": "28.12.2026 - 16:21 ΥΠΕΣ: Εγκρίθηκαν 141 προσλήψεις σε Δήμους και ΟΤΑ – Η κατανομή Ποιοι Δήμοι και φορείς ενισχύονται και πόσες θέσεις εγκρίθηκαν",
+   "url": "https://www.alfavita.gr/ergasia/573748_ypes-egkrithikan-141-proslipseis-se-dimoys-kai-ota-i-katanomi",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "27.12.2026 - 01:44 Δημόσιο: Τι δείχνει η απογραφή του 2026 Κατά 833 περισσότερες οι αποχωρήσεις από τις προσλήψεις μέχρι τον Αύγουστο του 2026",
-   "url": "https://www.alfavita.gr/ergasia/573466_dimosio-ti-deihnei-i-apografi-toy-2026",
+   "title": "28.12.2026 - 11:34 ΑΔΜΗΕ: 26 προσλήψεις αορίστου χρόνου - Από αύριο οι αιτήσεις Αναλυτικά η προκήρυξη και οι ειδικότητες",
+   "url": "https://www.alfavita.gr/ergasia/573691_admie-26-proslipseis-aoristoy-hronoy-apo-ayrio-oi-aitiseis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "28.12.2026 - 10:47 Επιθεώρηση Εργασίας: Μόνιμες προσλήψεις ΑμεΑ μέσω ΑΣΕΠ 8Κ/2026 Πώς κατανέμονται οι 11 θέσεις της προκήρυξης 8Κ/2026 του ΑΣΕΠ που αφορούν στην Επιθεώρηση Εργασίας",
+   "url": "https://www.alfavita.gr/ergasia/573681_epitheorisi-ergasias-monimes-proslipseis-amea-meso-asep-8k/2026",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "28.12.2026 - 05:12 Τριετίες: Πώς «ξεκλειδώνουν» από την 1η Ιανουαρίου 2027 Όλα όσα πρέπει να γνωρίζετε ενόψει του νέου έτους",
+   "url": "https://www.alfavita.gr/ergasia/573611_trieties-pos-xekleidonoyn-apo-tin-1i-ianoyarioy-2027",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "Δημόσιο: Πάνω από 70 προσλήψεις σε τρεις Δήμους της Αττικής – Οι ειδικότητες και οι αιτήσεις",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96969_dimosio-pano-apo-70-proslipseis-se-treis-dimoys-tis-attikis-oi",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "28 Δεκ 2026 15:31 Δήμος Λέρου: Προσλήψεις και χωρίς πτυχίο - Πότε ξεκινούν οι αιτήσεις Οι ζητούμενες ειδικότητες",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97125_dimos-leroy-proslipseis-kai-horis-ptyhio-pote-xekinoyn-oi-aitiseis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "28 Δεκ 2026 15:11 Δημόσιο: Έρχονται μόνιμες προσλήψεις στο Εθνικό Τυπογραφείο Πώς κατανέμονται οι θέσεις ανά ειδικότητα",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97124_dimosio-erhontai-monimes-proslipseis-sto-ethniko-typografeio",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "28 Δεκ 2026 12:56 ΑΔΜΗΕ: Προσλήψεις αορίστου χρόνου - Από αύριο οι αιτήσεις Η προκήρυξη αφορά απόφοιτους ΑΕΙ και ΤΕΙ, οι οποίοι θα εργαστούν με σύμβαση εργασίας αορίστου χρόνου",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97116_admie-proslipseis-aoristoy-hronoy-apo-ayrio-oi-aitiseis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "28 Δεκ 2026 11:43 ΑΣΕΠ: 16 προσλήψεις στη ΔΕΥΑ Φαιστού - Μέχρι αύριο οι αιτήσεις Οι ζητούμενες ειδικότητες",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97113_asep-16-proslipseis-sti-deya-faistoy-mehri-ayrio-oi-aitiseis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "28 Δεκ 2026 04:30 ΣΤΑΣΥ: Τέλος χρόνου για 80 προσλήψεις σε μετρό, ΗΣΑΠ και τραμ Λήγουν σήμερα οι αιτήσεις σε δύο προκηρύξεις της ΣΤΑΣΥ",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96884_stasy-telos-hronoy-gia-80-proslipseis-se-metro-isap-kai-tram",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]

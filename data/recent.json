@@ -1,19 +1,37 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-27T18:33+00:00",
+ "enimerosi": "2026-12-28T23:29+00:00",
  "proti_ektelesi": false,
  "listings": [
   {
-   "source": "alfavita",
-   "id": "573363",
-   "title": "25.12.2026 - 05:00 ΑΣΕΠ 8Κ/2026: 21 μόνιμες προσλήψεις στο υπουργείο Πολιτισμού Μόνιμες προσλήψεις ατόμων με αναπηρία σε υπηρεσίες του υπουργείου Πολιτισμού σε όλη τη χώρα -...",
-   "url": "https://www.alfavita.gr/ergasia/573363_asep-8k/2026-21-monimes-proslipseis-sto-ypoyrgeio-politismoy",
-   "apply": [
-    "mailto:"
-   ],
-   "first_seen": "2026-12-25",
-   "detail_file": "data/details/alfavita/573363.md",
-   "text_chars": 4742
+   "source": "jobfind",
+   "id": "96d0bc41-243c-45ca-9fce-738862b60f5c",
+   "title": "Brand Ambassadors καπνικών προϊόντων νέας γενιάς (part-time job)",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/96d0bc41-243c-45ca-9fce-738862b60f5c/",
+   "first_seen": "2026-12-29",
+   "detail_file": "data/details/jobfind/96d0bc41-243c-45ca-9fce-738862b60f5c.md",
+   "text_chars": 2830
+  },
+  {
+   "source": "jobfind",
+   "id": "6ef3bc28-2ac1-4237-b365-7f3853d1f822",
+   "title": "Operations Assistant - Βοηθός Διεύθυνσης Λειτουργίας",
+   "location": "Βοηθός Διεύθυνσης Λειτουργίας  - ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΜΕΤΑΜΟΡΦΩΣΗ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/6ef3bc28-2ac1-4237-b365-7f3853d1f822/",
+   "first_seen": "2026-12-29",
+   "detail_file": "data/details/jobfind/6ef3bc28-2ac1-4237-b365-7f3853d1f822.md",
+   "text_chars": 1516
+  },
+  {
+   "source": "jobfind",
+   "id": "4530baf2-e7da-4165-b17a-c918541e24d6",
+   "title": "Senior Travel Consultant | Εξερχόμενος Τουρισμός & Air Ticketing",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/4530baf2-e7da-4165-b17a-c918541e24d6/",
+   "first_seen": "2026-12-29",
+   "detail_file": "data/details/jobfind/4530baf2-e7da-4165-b17a-c918541e24d6.md",
+   "text_chars": 2229
   }
  ]
 }
