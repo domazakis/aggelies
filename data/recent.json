@@ -1,8 +1,17 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-28T23:29+00:00",
+ "enimerosi": "2026-12-29T20:56+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "proson",
+   "id": "96882",
+   "title": "29 Δεκ 2026 04:30 ΑΣΕΠ: 100 προσλήψεις σε μουσεία, μνημεία και αρχαιολογικούς χώρους Πότε ξεκινούν οι αιτήσεις για 100 προσλήψεις στον ΟΔΑΠ",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96882_asep-100-proslipseis-se-moyseia-mnimeia-kai-arhaiologikoys-horoys",
+   "first_seen": "2026-12-29",
+   "detail_file": "data/details/proson/96882.md",
+   "text_chars": 4623
+  },
   {
    "source": "jobfind",
    "id": "96d0bc41-243c-45ca-9fce-738862b60f5c",
