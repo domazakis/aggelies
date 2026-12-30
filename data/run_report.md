@@ -1,15 +1,15 @@
-# Συλλογή 2026-12-29 (20:56 UTC)
+# Συλλογή 2026-12-31 (23:36 UTC)
 
 | Πηγή | Αιτήματα OK | Βρέθηκαν | Νέες | Κόπηκαν από τίτλο | Σφάλματα |
 |---|---|---|---|---|---|
 | kariera | 0/30 | 0 | 0 | 0 | 30 |
-| workable | 10/17 | 40 | 0 | 1 | 7 |
-| jobfind | 19/19 | 136 | 0 | 4 | 0 |
+| workable | 10/17 | 36 | 0 | 1 | 7 |
+| jobfind | 19/19 | 133 | 0 | 5 | 0 |
 | onassis | 1/1 | 3 | 0 | 0 | 0 |
-| alfavita | 1/1 | 30 | 0 | 5 | 0 |
-| proson | 2/2 | 22 | 1 | 2 | 0 |
+| alfavita | 1/1 | 30 | 0 | 13 | 0 |
+| proson | 1/1 | 22 | 0 | 3 | 0 |
 
-Στο recent.json: 4 αγγελίες (από τις οποίες 1 νέες σήμερα).
+Στο recent.json: 4 αγγελίες (από τις οποίες 0 νέες σήμερα).
 
 jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing, Stelexi_Epixeiriseon, Account_Manager_Project_Manager, Dieuthintes_Dioikitika_Stelexi, Dioikisi_Olikis_Poiotitas, Symvouloi_Epixeiriseon, Symvouloi_Espa_Anaptyxiakon_Programmaton, Tourismos, Animateur_Personal_Trainer, Guest_Relations, Loipes_Eidikotites_Tourismou, Xenagoi, Polites_Touristikon_Katastimaton, Stelexi_Xenodoxeion
 
@@ -46,7 +46,7 @@ jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing,
 - HTTP 403: https://www.kariera.gr/en/jobs/strategy-or-planning-jobs?page=2
 
 ## Σφάλματα workable
-- HTTP 429: https://jobs.workable.com/api/v1/jobs?query=events&location=Athens&pageToken=eyJzZWFyY2hBdCI6IjIwMjYtMTItMjlUMjA6NTk6NTkuOTk5WiIsIm9mZnNldCI6WzEuMTg0MzQ0OCwwLDE3OTA3NjUxNjU1MjgsIjU4NWMxZWU1LTc0MWItNDU2OC05MTgzLTY1YmMyMGM4MWQ3MiJdfQ%3D%3D
+- HTTP 429: https://jobs.workable.com/api/v1/jobs?query=events&location=Athens&pageToken=eyJzZWFyY2hBdCI6IjIwMjYtMTItMzBUMjM6NTk6NTkuOTk5WiIsIm9mZnNldCI6WzEuMDAwMDExOCwwLDE3OTA3NjQwMzY5MTksImY3OWE3NDFhLWY3MWYtNDdkZi05ZWIzLTNjZTVmOTY3Y2Y0OSJdfQ%3D%3D
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=%CE%B5%CE%BA%CE%B4%CE%B7%CE%BB%CF%8E%CF%83%CE%B5%CE%B9%CF%82&location=Athens
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=event+manager&location=Athens
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=project+manager&location=Athens

@@ -1,76 +1,136 @@
 {
- "imerominia": "2026-12-29",
+ "imerominia": "2026-12-31",
  "excluded": [
   {
    "source": "workable",
-   "title": "Learning & Development Junior Associate",
-   "url": "https://jobs.workable.com/view/apEVUwCYbhUABs2WRi6dED/learning-%26-development-junior-associate-in-athens-at-cosmos-sport-s.a.",
-   "reason": "entry level/junior"
+   "title": "OSS Engineer (Order Management, Inventory & Service Activation)",
+   "url": "https://jobs.workable.com/view/eXhd2FD7oYEAGzk6C8ryJa/hybrid-oss-engineer-(order-management%2C-inventory-%26-service-activation)-in-athens-at-qualco-group",
+   "reason": "εκτός ρόλου"
   },
   {
    "source": "jobfind",
-   "title": "SEO Specialist",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/8fe9c9ec-1308-4043-920c-0730fd3fdf8a/",
+   "title": "Στελέχη Πωλήσεων/Sales Representatives | Πειραιάς",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/f916aee6-8d65-4fc1-ae98-ae4c4d61b0c2/",
+   "reason": "πωλήσεις"
+  },
+  {
+   "source": "jobfind",
+   "title": "Tεχνίτης Ξυλουργός",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/dc394dc0-9f28-474e-b40c-b2493c3f63fe/",
    "reason": "τίτλος εκτός ρόλων"
   },
   {
    "source": "jobfind",
-   "title": "Επόπτης Δικτύου Καταστημάτων (Retail Operations Supervisor)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c38764f4-f373-46f4-b502-309d2b54bf34/",
-   "reason": "λιανική"
+   "title": "Α' & Β' Μάγειρες",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2211af28-378d-4980-ae98-98bf353ea6f9/",
+   "reason": "εστίαση"
   },
   {
    "source": "jobfind",
-   "title": "Bartenders και Bar Assistants",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/7c3b914c-0a48-40b1-8f0e-ddc4911c9448/",
+   "title": "Front Office Supervisor",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/45fbc52c-4c78-488e-ad16-78d6573cfc13/",
    "reason": "τίτλος εκτός ρόλων"
   },
   {
    "source": "jobfind",
-   "title": "Executive Lounge Waiter/ Waitress | Conrad Athens The Ilisian",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a70803a3-3ca5-4287-89be-95e7d1585186/",
+   "title": "Wellness Curator Manager - Varkiza",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/25797381-ca40-430b-9587-696b62dc52bc/",
    "reason": "τίτλος εκτός ρόλων"
   },
   {
    "source": "alfavita",
-   "title": "29.12.2026 - 19:23 Πλοίαρχοι κρουαζιερόπλοιων: Πόσα κερδίζουν και πόσους μήνες τον χρόνο βρίσκονται στη θάλασσα; Τι καθορίζει τον μισθό και ποιες είναι οι απαιτήσεις της θέσης",
-   "url": "https://www.alfavita.gr/ergasia/573920_ploiarhoi-kroyazieroploion-posa-kerdizoyn-kai-posoys-mines-ton-hrono-briskontai-sti",
+   "title": "30.12.2026 - 20:07 ΑΣΕΠ: Με 5.128 μόνιμες προσλήψεις έρχεται το 2027 – Η επίσημη λίστα Πέντε σχέδια προκηρύξεων στο στάδιο της επεξεργασίας αποκάλυψε το ΑΣΕΠ, με θέσεις για υποψηφίους...",
+   "url": "https://www.alfavita.gr/ergasia/574079_asep-me-5128-monimes-proslipseis-erhetai-2027-i-episimi-lista",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "29.12.2026 - 15:25 ΑΣΕΠ 2ΓΒ/2026: Πότε αναμένονται τα οριστικά αποτελέσματα για τις 4.747 μόνιμες θέσεις Στην τελική ευθεία η διαδικασία για χιλιάδες υποψηφίους του δεύτερου πανελλήνιου γραπτού...",
-   "url": "https://www.alfavita.gr/ergasia/573892_asep-2gb/2026-pote-anamenontai-ta-oristika-apotelesmata-gia-tis-4747-monimes-theseis",
+   "title": "30.12.2026 - 15:59 ΑΣΕΠ: 1.111 μόνιμες προσλήψεις ΑμεΑ – Οι κωδικοί που δέχονται όλα τα πτυχία Ξεκίνησαν οι αιτήσεις στην 8Κ/2026 του ΑΣΕΠ, συμμετέχουν απόφοιτοι Γυμνασίου-Λυκείου και πτυχιούχοι...",
+   "url": "https://www.alfavita.gr/ergasia/574051_asep-1111-monimes-proslipseis-amea-oi-kodikoi-poy-dehontai-ola-ta-ptyhia",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "29.12.2026 - 10:42 Λιμενικό: 43 προσλήψεις κυβερνητών και μηχανικών - Από 12 Ιανουαρίου οι αιτήσεις Οι υποψήφιοι θα πρέπει να μην έχουν υπερβεί το 30ο έτος της ηλικίας τους",
-   "url": "https://www.alfavita.gr/ergasia/573834_limeniko-43-proslipseis-kyberniton-kai-mihanikon-apo-12-ianoyarioy-oi-aitiseis",
+   "title": "30.12.2026 - 15:12 Μόνιμες προσλήψεις στο ίδιο το ΑΣΕΠ μέσω της προκήρυξης 4ΓΒ/2026 Το ΑΣΕΠ αναζητά ψυχολόγους μέσω του 2ου πανελλήνιου γραπτού διαγωνισμού για να συμβάλλουν στον...",
+   "url": "https://www.alfavita.gr/ergasia/574043_monimes-proslipseis-sto-idio-asep-meso-tis-prokiryxis-4gb/2026",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "29.12.2026 - 09:32 ΑΣΕΠ 8Κ/2026: 1.111 μόνιμες προσλήψεις ΑμεΑ - Από αύριο οι αιτήσεις Υποχρεωτική είναι η αγορά παραβόλου πριν από την αίτηση, ύψους 15 ευρώ",
-   "url": "https://www.alfavita.gr/ergasia/573815_asep-8k/2026-1111-monimes-proslipseis-amea-apo-ayrio-oi-aitiseis",
+   "title": "30.12.2026 - 13:42 Προσλήψεις στην Πυροσβεστική: Μέχρι πότε οι αιτήσεις για τις 44 θέσεις εργασίας 44 προσλήψεις χειριστών και τεχνικών εναέριων μέσων",
+   "url": "https://www.alfavita.gr/ergasia/574023_proslipseis-stin-pyrosbestiki-mehri-pote-oi-aitiseis-gia-tis-44-theseis-ergasias",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "29.12.2026 - 08:23 Παιδικοί σταθμοί: Τα κριτήρια διορισμού και η μοριοδότηση των υποψηφίων Πώς θα γίνουν οι προσλήψεις τακτικού προσωπικού στους δημοτικούς παιδικούς, βρεφικούς και...",
-   "url": "https://www.alfavita.gr/ergasia/573798_paidikoi-stathmoi-ta-kritiria-diorismoy-kai-i-moriodotisi-ton-ypopsifion",
+   "title": "30.12.2026 - 13:14 ΑΔΜΗΕ: Προσλήψεις αορίστου χρόνου - Ξεκίνησαν οι αιτήσεις Οι ειδικότητες που ζητούνται",
+   "url": "https://www.alfavita.gr/ergasia/574019_admie-proslipseis-aoristoy-hronoy-xekinisan-oi-aitiseis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "30.12.2026 - 10:29 ΔΥΠΑ: 102 δωρεάν εργαστήρια τον Ιανουάριο για όσους αναζητούν δουλειά – Πώς θα δηλώσετε συμμετοχή Βιογραφικό, συνεντεύξεις, επαγγελματικές δεξιότητες και επιχειρηματικότητα στο επίκεντρο των...",
+   "url": "https://www.alfavita.gr/ergasia/573976_dypa-102-dorean-ergastiria-ton-ianoyario-gia-osoys-anazitoyn-doyleia-pos-tha",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "30.12.2026 - 10:28 ΑΣΕΠ: Έρχονται 3.700 θέσεις για αποφοίτους λυκείου, τι να ετοιμάσετε από τώρα Η προκήρυξη αναμένεται στα τέλη Ιανουαρίου και δεν έχει γραπτό διαγωνισμό. Πώς βγαίνουν τα μόρια...",
+   "url": "https://www.alfavita.gr/ergasia/573975_asep-erhontai-3700-theseis-gia-apofoitoys-lykeioy-ti-na-etoimasete-apo-tora",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "30.12.2026 - 10:27 ΑΣΕΠ 4ΓΒ/2026: Τελευταίες ημέρες για 35 μόνιμες θέσεις Οι αιτήσεις κλείνουν την Τρίτη 5 Ιανουαρίου στις 14:00. Οι 28 από τις 35 θέσεις είναι σε αεροδρόμια...",
+   "url": "https://www.alfavita.gr/ergasia/573974_asep-4gb/2026-teleytaies-imeres-gia-35-monimes-theseis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "30.12.2026 - 09:07 ΟΟΣΑ: Τι εισηγείται για εργαζόμενους συνταξιούχους, γυναίκες και κατώτατο μισθό 12 προτάσεις για την απασχόληση",
+   "url": "https://www.alfavita.gr/ergasia/573957_oosa-ti-eisigeitai-gia-ergazomenoys-syntaxioyhoys-gynaikes-kai-katotato-mistho",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "30.12.2026 - 07:45 Συλλογικές συμβάσεις εργασίας: Ποιες αυξήσεις έρχονται το 2027 Γιατί η Ελλάδα παραμένει ουραγός στην ΕΕ",
+   "url": "https://www.alfavita.gr/ergasia/573948_syllogikes-symbaseis-ergasias-poies-ayxiseis-erhontai-2027",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "30.12.2026 - 00:26 Δουλειά την Πρωτοχρονιά: Πόσα παίρνουν μισθωτοί και ημερομίσθιοι Η προσαύξηση 75% δεν είναι χάρη του εργοδότη. Τι αντιστοιχεί σε ευρώ με τον κατώτατο μισθό και τι...",
+   "url": "https://www.alfavita.gr/ergasia/573936_doyleia-tin-protohronia-posa-pairnoyn-misthotoi-kai-imeromisthioi",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "30.12.2026 - 00:17 Εργαζόμενοι στο μέταλλο: Τρεις αυξήσεις, η πρώτη την Πρωτοχρονιά Η νέα συλλογική σύμβαση φέρνει σταδιακές αυξήσεις έως το 2028. Τα νέα ημερομίσθια, οι μισθοί των...",
+   "url": "https://www.alfavita.gr/ergasia/573935_ergazomenoi-sto-metallo-treis-ayxiseis-i-proti-tin-protohronia",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "29.12.2026 - 23:46 ΔΥΠΑ: Τελευταία ημέρα για 200 θέσεις με μισθό έως 1.200 ευρώ Την Τετάρτη 30 Δεκεμβρίου στις 23:59 κλείνει η πλατφόρμα για τις θέσεις στα Κέντρα Κοινωνικής...",
+   "url": "https://www.alfavita.gr/ergasia/573932_dypa-teleytaia-imera-gia-200-theseis-me-mistho-eos-1200-eyro",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "29 Δεκ 2026 14:02 Προσλήψεις αορίστου χρόνου στον ΑΔΜΗΕ - Ξεκίνησαν οι αιτήσεις Πού κάνετε αίτηση",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/97143_proslipseis-aoristoy-hronoy-ston-admie-xekinisan-oi-aitiseis",
+   "title": "ΑΣΕΠ: 44 προσλήψεις στο Πυροσβεστικό Σώμα - Μέχρι πότε οι αιτήσεις",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97161_asep-44-proslipseis-sto-pyrosbestiko-soma-mehri-pote-oi-aitiseis",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "29 Δεκ 2026 11:53 ΑΣΕΠ - Περιφέρεια Νοτίου Αιγαίου: Νέες προσλήψεις - Οι ειδικότητες Οι προσλήψεις θα υλοποιηθούν για την κάλυψη αναγκών, στην Περιφέρεια Νοτίου Αιγαίου, που εδρεύει...",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/97136_asep-perifereia-notioy-aigaioy-nees-proslipseis-oi-eidikotites",
+   "title": "30 Δεκ 2026 15:38 Ιωάννινα - Προσλήψεις στον «Ξενώνα Φιλοξενίας Γυναικών Θυμάτων Βίας και των Παιδιών τους»: Από αύριο οι αιτήσεις Αναλυτικά οι ζητούμενες ειδικότητες",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97170_ioannina-proslipseis-ston-xenona-filoxenias-gynaikon-thymaton-bias-kai",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "30 Δεκ 2026 15:11 Προγραμματισμός προσλήψεων 2027: Έρχονται 21 μόνιμες θέσεις στο ΑΠΕ - ΜΠΕ Οι διαθέσιμες 21 θέσεις αφορούν τρεις εκπαιδευτικές κατηγορίες: Πανεπιστημιακής (ΠΕ), Τεχνολογικής...",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97169_programmatismos-proslipseon-2027-erhontai-21-monimes-theseis-sto-ape-mpe",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]
