@@ -1,8 +1,18 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-30T23:36+00:00",
+ "enimerosi": "2026-12-31T20:39+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "jobfind",
+   "id": "f5b28410-a506-4f66-b941-a34ec1639475",
+   "title": "Συντονιστής / Συντονίστρια Προωθητικών Ενεργειών (Field & Office)",
+   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΑΜΠΕΛΟΚΗΠΟΙ",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/f5b28410-a506-4f66-b941-a34ec1639475/",
+   "first_seen": "2026-12-31",
+   "detail_file": "data/details/jobfind/f5b28410-a506-4f66-b941-a34ec1639475.md",
+   "text_chars": 2029
+  },
   {
    "source": "proson",
    "id": "96882",
