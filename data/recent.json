@@ -1,8 +1,17 @@
 {
  "_perigrafi": "Αγγελίες που εμφανίστηκαν για πρώτη φορά τις τελευταίες 3 ημέρες. Το πλήρες κείμενο κάθε αγγελίας είναι στο detail_file. Έχουν ήδη αφαιρεθεί όσες είναι προφανώς άσχετες από τον τίτλο (δες excluded.json).",
- "enimerosi": "2026-12-31T20:39+00:00",
+ "enimerosi": "2027-01-01T20:59+00:00",
  "proti_ektelesi": false,
  "listings": [
+  {
+   "source": "proson",
+   "id": "97208",
+   "title": "ΟΔΑΠ: 100 προσλήψεις σε 18 περιοχές της χώρας - Πότε ανοίγουν οι αιτήσεις",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97208_odap-100-proslipseis-se-18-periohes-tis-horas-pote-anoigoyn-oi-aitiseis",
+   "first_seen": "2027-01-01",
+   "detail_file": "data/details/proson/97208.md",
+   "text_chars": 6062
+  },
   {
    "source": "jobfind",
    "id": "f5b28410-a506-4f66-b941-a34ec1639475",
@@ -12,45 +21,6 @@
    "first_seen": "2026-12-31",
    "detail_file": "data/details/jobfind/f5b28410-a506-4f66-b941-a34ec1639475.md",
    "text_chars": 2029
-  },
-  {
-   "source": "proson",
-   "id": "96882",
-   "title": "29 Δεκ 2026 04:30 ΑΣΕΠ: 100 προσλήψεις σε μουσεία, μνημεία και αρχαιολογικούς χώρους Πότε ξεκινούν οι αιτήσεις για 100 προσλήψεις στον ΟΔΑΠ",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96882_asep-100-proslipseis-se-moyseia-mnimeia-kai-arhaiologikoys-horoys",
-   "first_seen": "2026-12-29",
-   "detail_file": "data/details/proson/96882.md",
-   "text_chars": 4623
-  },
-  {
-   "source": "jobfind",
-   "id": "96d0bc41-243c-45ca-9fce-738862b60f5c",
-   "title": "Brand Ambassadors καπνικών προϊόντων νέας γενιάς (part-time job)",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/96d0bc41-243c-45ca-9fce-738862b60f5c/",
-   "first_seen": "2026-12-29",
-   "detail_file": "data/details/jobfind/96d0bc41-243c-45ca-9fce-738862b60f5c.md",
-   "text_chars": 2830
-  },
-  {
-   "source": "jobfind",
-   "id": "6ef3bc28-2ac1-4237-b365-7f3853d1f822",
-   "title": "Operations Assistant - Βοηθός Διεύθυνσης Λειτουργίας",
-   "location": "Βοηθός Διεύθυνσης Λειτουργίας  - ΑΘΗΝΑ - ΑΤΤΙΚΗ - ΜΕΤΑΜΟΡΦΩΣΗ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/6ef3bc28-2ac1-4237-b365-7f3853d1f822/",
-   "first_seen": "2026-12-29",
-   "detail_file": "data/details/jobfind/6ef3bc28-2ac1-4237-b365-7f3853d1f822.md",
-   "text_chars": 1516
-  },
-  {
-   "source": "jobfind",
-   "id": "4530baf2-e7da-4165-b17a-c918541e24d6",
-   "title": "Senior Travel Consultant | Εξερχόμενος Τουρισμός & Air Ticketing",
-   "location": "ΑΘΗΝΑ - ΑΤΤΙΚΗ",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/4530baf2-e7da-4165-b17a-c918541e24d6/",
-   "first_seen": "2026-12-29",
-   "detail_file": "data/details/jobfind/4530baf2-e7da-4165-b17a-c918541e24d6.md",
-   "text_chars": 2229
   }
  ]
 }

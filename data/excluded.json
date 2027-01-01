@@ -1,46 +1,22 @@
 {
- "imerominia": "2026-12-31",
+ "imerominia": "2027-01-01",
  "excluded": [
   {
    "source": "alfavita",
-   "title": "31.12.2026 - 14:38 Πολεμική Αεροπορία: Mόνιμες προσλήψεις εκτός Πανελλαδικών σε θέσεις αξιωματικών Μόνιμες θέσεις στην Πολεμική Αεροπορία για πτυχιούχους ΑΕΙ και χωρίς συμμετοχή στις Πανελλαδικές...",
-   "url": "https://www.alfavita.gr/ergasia/574179_polemiki-aeroporia-monimes-proslipseis-ektos-panelladikon-se-theseis-axiomatikon",
+   "title": "01.01.2027 - 11:49 Τριετίες 2027: Ποιοι εργαζόμενοι παίρνουν αύξηση από 1η Ιανουαρίου Τριετίες, νέος κατώτατος μισθός και Συλλογικές Συμβάσεις",
+   "url": "https://www.alfavita.gr/ergasia/574241_trieties-2027-poioi-ergazomenoi-pairnoyn-ayxisi-apo-1i-ianoyarioy",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "31.12.2026 - 13:21 Δημόσιο: Μέχρι τι ώρα λειτουργούν οι υπηρεσίες και τι ισχύει για τους εργαζόμενους Ημιαργία σήμερα, 31 Δεκεμβρίου",
-   "url": "https://www.alfavita.gr/ergasia/574163_dimosio-mehri-ti-ora-leitoyrgoyn-oi-ypiresies-kai-ti-ishyei-gia-toys-ergazomenoys",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "31.12.2026 - 05:30 Μισθοί: Ποιοι κερδίζουν περισσότερα το 2027 – Όλες οι αυξήσεις σε ιδιωτικό και δημόσιο τομέα Τριετίες, νέα αύξηση του κατώτατου μισθού, μειωμένες ασφαλιστικές εισφορές και πρόσθετες παροχές...",
-   "url": "https://www.alfavita.gr/ergasia/573879_misthoi-poioi-kerdizoyn-perissotera-2027-oles-oi-ayxiseis-se-idiotiko-kai-dimosio",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "31.12.2026 - 02:00 ΑΣΕΠ: Ψάχνει εργασιακούς ψυχολόγους για να αλλάξουν τις προσλήψεις στο Δημόσιο Μόνιμες θέσεις ΠΕ Ψυχολόγων με εξειδίκευση στην εργασιακή ψυχολογία ανοίγει το ίδιο το ΑΣΕΠ μέσω...",
-   "url": "https://www.alfavita.gr/ergasia/574092_asep-psahnei-ergasiakoys-psyhologoys-gia-na-allaxoyn-tis-proslipseis-sto-dimosio",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "alfavita",
-   "title": "31.12.2026 - 01:45 Αξιολόγηση: Τέλος στις μονομερείς αλλαγές στις εκθέσεις – Τι αλλάζει στο Δημόσιο Τι αλλάζει για τους υπαλλήλους που κρίνονται «χαμηλής απόδοσης» και όσα δεν μπορούν πλέον να κάνουν...",
-   "url": "https://www.alfavita.gr/ergasia/574059_axiologisi-telos-stis-monomereis-allages-stis-ektheseis-ti-allazei-sto-dimosio",
+   "title": "01.01.2027 - 04:00 Εργασία χωρίς προοπτική για τους μεγαλύτερους, ανεργία για τους νέους – Το δημογραφικό αδιέξοδο της ελληνικής αγοράς Η εκπαίδευση βρίσκεται στο επίκεντρο, με την αξιοποίηση συνταξιούχων να αναδεικνύει ",
+   "url": "https://www.alfavita.gr/ergasia/573978_ergasia-horis-prooptiki-gia-toys-megalyteroys-anergia-gia-toys-neoys-dimografiko",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "31 Δεκ 2026 16:32 ΥΠΑΑΤ: 47 προσλήψεις και χωρίς πτυχίο - Μέχρι πότε οι αιτήσεις Δείτε τις ζητούμενες ειδικότητες",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/97198_ypaat-47-proslipseis-kai-horis-ptyhio-mehri-pote-oi-aitiseis",
-   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
-  },
-  {
-   "source": "proson",
-   "title": "31 Δεκ 2026 04:30 ΟΣΥ: Τέλος χρόνου για προσλήψεις στα λεωφορεία της Αττικής Λήγει σήμερα η προθεσμία υποβολής των αιτήσεων για προσλήψεις οδηγών στην ΟΣΥ",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/96826_osy-telos-hronoy-gia-proslipseis-sta-leoforeia-tis-attikis",
+   "title": "01 Ιαν 2027 17:11 ΑΔΜΗΕ: Άνοιξαν 26 θέσεις εργασίας με συμβάσεις αορίστου χρόνου Σε εξέλιξη βρίσκεται η διαδικασία υποβολής αιτήσεων για την πρόσληψη 26 νέων εργαζομένων στον...",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97216_admie-anoixan-26-theseis-ergasias-me-symbaseis-aoristoy-hronoy",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]
