@@ -1,15 +1,15 @@
-# Συλλογή 2027-01-01 (20:59 UTC)
+# Συλλογή 2027-01-02 (19:02 UTC)
 
 | Πηγή | Αιτήματα OK | Βρέθηκαν | Νέες | Κόπηκαν από τίτλο | Σφάλματα |
 |---|---|---|---|---|---|
 | kariera | 0/30 | 0 | 0 | 0 | 30 |
-| workable | 10/17 | 34 | 0 | 0 | 7 |
-| jobfind | 19/19 | 131 | 0 | 0 | 0 |
+| workable | 10/17 | 32 | 0 | 0 | 7 |
+| jobfind | 19/19 | 126 | 0 | 0 | 0 |
 | onassis | 1/1 | 3 | 0 | 0 | 0 |
-| alfavita | 1/1 | 30 | 0 | 2 | 0 |
-| proson | 2/2 | 22 | 1 | 1 | 0 |
+| alfavita | 1/1 | 30 | 0 | 3 | 0 |
+| proson | 1/1 | 22 | 0 | 4 | 0 |
 
-Στο recent.json: 2 αγγελίες (από τις οποίες 1 νέες σήμερα).
+Στο recent.json: 2 αγγελίες (από τις οποίες 0 νέες σήμερα).
 
 jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing, Stelexi_Epixeiriseon, Account_Manager_Project_Manager, Dieuthintes_Dioikitika_Stelexi, Dioikisi_Olikis_Poiotitas, Symvouloi_Epixeiriseon, Symvouloi_Espa_Anaptyxiakon_Programmaton, Tourismos, Animateur_Personal_Trainer, Guest_Relations, Loipes_Eidikotites_Tourismou, Xenagoi, Polites_Touristikon_Katastimaton, Stelexi_Xenodoxeion
 
@@ -46,7 +46,7 @@ jobfind υποκατηγορίες: Marketing, Event-Planner, Stelexi_Marketing,
 - HTTP 403: https://www.kariera.gr/en/jobs/strategy-or-planning-jobs?page=2
 
 ## Σφάλματα workable
-- HTTP 429: https://jobs.workable.com/api/v1/jobs?query=events&location=Athens&pageToken=eyJzZWFyY2hBdCI6IjIwMjctMDEtMDFUMjA6NTk6NTkuOTk5WiIsIm9mZnNldCI6WzAuOTk4OTM5MiwwLDE3OTA3NjQwMzY5MTksImY3OWE3NDFhLWY3MWYtNDdkZi05ZWIzLTNjZTVmOTY3Y2Y0OSJdfQ%3D%3D
+- HTTP 429: https://jobs.workable.com/api/v1/jobs?query=events&location=Athens&pageToken=eyJzZWFyY2hBdCI6IjIwMjctMDEtMDJUMTk6NTk6NTkuOTk5WiIsIm9mZnNldCI6WzAuOTk3OTE0LDAsMTc5MDc2NDAzNjkxOSwiZjc5YTc0MWEtZjcxZi00N2RmLTllYjMtM2NlNWY5NjdjZjQ5Il19
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=%CE%B5%CE%BA%CE%B4%CE%B7%CE%BB%CF%8E%CF%83%CE%B5%CE%B9%CF%82&location=Athens
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=event+manager&location=Athens
 - HTTP 429: https://jobs.workable.com/api/v1/jobs?query=project+manager&location=Athens

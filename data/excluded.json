@@ -1,22 +1,46 @@
 {
- "imerominia": "2027-01-01",
+ "imerominia": "2027-01-02",
  "excluded": [
   {
    "source": "alfavita",
-   "title": "01.01.2027 - 11:49 Τριετίες 2027: Ποιοι εργαζόμενοι παίρνουν αύξηση από 1η Ιανουαρίου Τριετίες, νέος κατώτατος μισθός και Συλλογικές Συμβάσεις",
-   "url": "https://www.alfavita.gr/ergasia/574241_trieties-2027-poioi-ergazomenoi-pairnoyn-ayxisi-apo-1i-ianoyarioy",
+   "title": "02.01.2027 - 15:07 35ωρο με μισθό άνω των 4.000 ευρώ και 30 ημέρες άδεια Πόσο πληρώνεται η ώρα και τι ισχύει στην Ελλάδα",
+   "url": "https://www.alfavita.gr/ergasia/574322_35oro-me-mistho-ano-ton-4000-eyro-kai-30-imeres-adeia",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "alfavita",
-   "title": "01.01.2027 - 04:00 Εργασία χωρίς προοπτική για τους μεγαλύτερους, ανεργία για τους νέους – Το δημογραφικό αδιέξοδο της ελληνικής αγοράς Η εκπαίδευση βρίσκεται στο επίκεντρο, με την αξιοποίηση συνταξιούχων να αναδεικνύει ",
-   "url": "https://www.alfavita.gr/ergasia/573978_ergasia-horis-prooptiki-gia-toys-megalyteroys-anergia-gia-toys-neoys-dimografiko",
+   "title": "02.01.2027 - 14:18 Πώς θα πληρωθούν όσοι εργαστούν τα Θεοφάνια 2027 Τι ισχύει για εργαζόμενους με μηνιαίο μισθό και ημερομίσθιο, τις επιχειρήσεις που θα λειτουργήσουν...",
+   "url": "https://www.alfavita.gr/ergasia/574318_pos-tha-plirothoyn-osoi-ergastoyn-ta-theofania-2027",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "alfavita",
+   "title": "02.01.2027 - 12:44 ΑΣΕΠ: Αποτελέσματα σε 7 προκηρύξεις – Έρχονται 9.375 μόνιμες θέσεις στο Δημόσιο Ποιες προκηρύξεις του ΑΣΕΠ βρίσκονται στην τελική ευθεία, πού έρχονται προσωρινοί και οριστικοί...",
+   "url": "https://www.alfavita.gr/ergasia/574310_asep-apotelesmata-se-7-prokiryxeis-erhontai-9375-monimes-theseis-sto-dimosio",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   },
   {
    "source": "proson",
-   "title": "01 Ιαν 2027 17:11 ΑΔΜΗΕ: Άνοιξαν 26 θέσεις εργασίας με συμβάσεις αορίστου χρόνου Σε εξέλιξη βρίσκεται η διαδικασία υποβολής αιτήσεων για την πρόσληψη 26 νέων εργαζομένων στον...",
-   "url": "https://www.proson.gr/ergasia/prokiryxeis/97216_admie-anoixan-26-theseis-ergasias-me-symbaseis-aoristoy-hronoy",
+   "title": "Θεσσαλονίκη: Ετήσιες προσλήψεις στον Δήμο Αμπελοκήπων - Μενεμένης",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97232_thessaloniki-etisies-proslipseis-ston-dimo-ampelokipon-menemenis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "Λιμενικό Σώμα: Δεκάδες νέες θέσεις – Πότε ξεκινούν οι αιτήσεις",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97229_limeniko-soma-dekades-nees-theseis-pote-xekinoyn-oi-aitiseis",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "02 Ιαν 2027 17:24 Δήμος Νεάπολης - Συκεών: Προσλήψεις αποφοίτων λυκείου Ποιες είναι οι ειδικότητες για τις προσλήψεις στον Δήμο Νεάπολης - Συκεών",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/97239_dimos-neapolis-sykeon-proslipseis-apofoiton-lykeioy",
+   "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
+  },
+  {
+   "source": "proson",
+   "title": "02 Ιαν 2027 04:30 Διορισμός στην Ευρωπαϊκή Ένωση με μισθό έως 8.911 ευρώ - Οι 203 θέσεις Πότε λήγουν οι αιτήσεις",
+   "url": "https://www.proson.gr/ergasia/prokiryxeis/96936_diorismos-stin-eyropaiki-enosi-me-mistho-eos-8911-eyro-oi-203-theseis",
    "reason": "είδηση εκτός πολιτισμού/ιδρυμάτων"
   }
  ]
